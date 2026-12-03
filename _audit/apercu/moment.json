@@ -1,0 +1,18 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 5.2,
+  "epingle": true,
+  "change": 97
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 94,
+  "longueur": 5.6,
+  "epingle": true,
+  "change": 70
+ }
+]

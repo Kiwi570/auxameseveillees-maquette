@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Aux Âmes Éveillées",
+  "slogan": "1er réseau 5D",
+  "url": "https://auxameseveillees-maquette.vercel.app/",
+  "email": "contact@auxameseveillees.fr",
+  "telephone": "+33675525525",
+  "address": { "@type": "PostalAddress", "streetAddress": "3 avenue de la Mandallaz", "postalCode": "74000", "addressLocality": "Annecy", "addressCountry": "FR" },
+  "founder": { "@type": "Person", "name": "Céline Andreo" },
+  "description": "Réseau de praticiennes qui accompagnent l'éveil de conscience : annuaire, domaines, lexique et rencontres."
+}

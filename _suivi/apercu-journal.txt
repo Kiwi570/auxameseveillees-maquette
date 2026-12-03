@@ -1,0 +1,13 @@
+Aperçu de / · dossier /home/claude/auxameseveillees-maquette/_audit/apercu
+  ordinateur : intro 2.6 s, défilement 18.2 s, voile vers /praticiennes · accueil-ordinateur.mp4 (1931 Ko)
+  telephone : intro 2.5 s, défilement 20 s, voile vers /praticiennes · accueil-telephone.mp4 (931 Ko)
+  planche.jpg (avec la vitrine en tête)
+  ordinateur : premier écran, 0 % bouge seul en 2 s, 5 % réagit à la souris (pour information : un premier écran sobre est permis)
+  telephone : premier écran, 0 % bouge seul en 2 s (pour information : un premier écran sobre est permis)
+  ordinateur : le moment occupe 99 % de l’écran, scène de 5,2 écran(s), en place pendant le défilement, 97 % de l’écran change du début à la fin
+  téléphone : le moment occupe 94 % de l’écran, scène de 5,6 écran(s), en place pendant le défilement, 70 % de l’écran change du début à la fin
+  ordinateur : accueil de 12.4 écrans de défilement, scènes épinglées comprises · aucun écran presque vide sur 23
+  telephone : accueil de 14.9 écrans de défilement, scènes épinglées comprises · A REGARDER : 1 écran(s) presque vide(s) sur 26, à 90 % de la page
+  images-ordinateur.jpg, images-telephone.jpg (le film en mosaïque), vides.json, moment.json
+  Les trois questions du moment, à vérifier sur le film du TÉLÉPHONE : occupe-t-il l’écran ? est-ce le visiteur qui le fait avancer ? la phrase « Le visiteur voit ou essaie… Il comprend… Il peut ensuite… » est-elle vraie ?
+  À regarder soi-même avant de l’envoyer, à côté de la planche des favorites (_suivi/favoris.jpg) : l’accueil est-il à leur niveau, sans leur ressembler ?

@@ -1,0 +1,52 @@
+[
+  { "cle": "corps", "titre": "votre corps", "nom": "Votre corps", "image": "grok/domaine-corps",
+    "intro": "Des approches pour le bien-être du corps et de l'âme : massage, respiration, relaxation, thérapies, soin de soi.",
+    "court": "Massage, respiration, relaxation : le corps d'abord.",
+    "citation": "Je prends soin de Moi donc je prends soin de l'Autre.", "auteur": "",
+    "pratiques": [
+      { "nom": "Janzu", "definition": "Pratiqué en eau chaude, pour la détente musculaire et la reconnexion à soi.", "par": ["celine-andreo"] },
+      { "nom": "Massage métamorphique", "definition": "Un toucher très léger, inspiré de la réflexologie, sur les pieds, les mains et la tête.", "par": ["celine-andreo"] },
+      { "nom": "Massage", "definition": "Des gestes des mains pour le bien-être du corps et de l'esprit.", "par": ["celine-andreo"] },
+      { "nom": "Réflexologie", "definition": "Un travail sur des points réflexes, ici associé à un soin énergétique par acupression.", "par": ["angelique-roland"] },
+      { "nom": "Psychothérapie", "definition": "Citée par le réseau dans ce domaine.", "par": [], "autres": ["Isabelle Roptin-Saillant"] }
+    ] },
+  { "cle": "lieu", "titre": "votre lieu de vie", "nom": "Votre lieu de vie", "image": "grok/domaine-lieu",
+    "intro": "De bonnes énergies au service de la maison, du jardin, du lieu de travail, des lieux de vacances, des animaux et des plantes.",
+    "court": "La maison, le jardin, le travail, les bêtes et les plantes.",
+    "citation": "J'honore le végétal, l'animal et le minéral en moi et autour de moi.", "auteur": "",
+    "pratiques": [
+      { "nom": "Feng shui", "definition": "Un art chinois d'aménager chaque pièce pour que l'énergie, le chi, y circule au mieux.", "par": [] }
+    ],
+    "appel": "Vous pratiquez le feng shui ? Rejoignez le réseau." },
+  { "cle": "alimentation", "titre": "votre alimentation", "nom": "Votre alimentation", "image": "grok/domaine-alimentation",
+    "intro": "Des nourritures physiques et spirituelles, qui donnent de l'énergie et soutiennent notre véhicule terrestre : le corps.",
+    "court": "Ce qui nourrit le corps, et ce qui nourrit l'âme.",
+    "citation": "Fais du bien à ton corps pour que ton âme ait envie d'y rester.", "auteur": "Proverbe indien",
+    "pratiques": [
+      { "nom": "Naturopathie", "definition": "Des pratiques d'hygiène de vie fondées sur des moyens naturels.", "par": [] },
+      { "nom": "Hydrothérapie", "definition": "L'eau, sous toutes ses formes, au service du bien-être.", "par": [] },
+      { "nom": "Phytothérapie", "definition": "L'usage des plantes pour accompagner le bien-être.", "par": [] },
+      { "nom": "Équilibrage alimentaire", "definition": "Retrouver une alimentation qui convient à son corps.", "par": [] }
+    ],
+    "appel": "Vous êtes naturopathe ou phytothérapeute ? Rejoignez le réseau." },
+  { "cle": "mission", "titre": "votre mission de vie", "nom": "Votre mission de vie", "image": "grok/domaine-mission",
+    "intro": "Trouver sa voie, changer de direction ou faire grandir son activité, par un métier, une formation, l'éducation ou l'art.",
+    "court": "Trouver sa voie, ou changer de direction.",
+    "citation": "Vous êtes unique, le monde a besoin de vos talents.", "auteur": "",
+    "pratiques": [
+      { "nom": "Coaching de vie", "definition": "Un accompagnement pour atteindre ses objectifs de vie et trouver en soi de quoi traverser les changements.", "par": ["sarah-depigny", "marie-laure-guille"] },
+      { "nom": "Constellations familiales", "definition": "Comprendre, libérer et honorer sa lignée, en groupe ou en individuel.", "par": ["audrey-cinti"] },
+      { "nom": "PNL", "definition": "La programmation neurolinguistique, pour changer ses façons de penser et d'agir.", "par": ["isabelle-marini"] },
+      { "nom": "Psychothérapie", "definition": "Citée par le réseau dans ce domaine.", "par": [], "autres": ["Isabelle Roptin-Saillant"] }
+    ] },
+  { "cle": "spiritualite", "titre": "votre spiritualité", "nom": "Votre spiritualité", "image": "grok/domaine-spiritualite",
+    "intro": "Retrouver son Soi supérieur par la méditation, l'énergétique, le chamanisme et d'autres outils, pour s'aligner avec son cœur.",
+    "court": "Méditation, énergétique, chamanisme : s'aligner avec son cœur.",
+    "citation": "Il est temps de regagner le contrôle de nos pensées et de nos émotions.", "auteur": "",
+    "pratiques": [
+      { "nom": "Chamanisme", "definition": "Se relier à son environnement, à ses intuitions et à des savoirs enfouis : c'est le voyage chamanique.", "par": ["celine-andreo"], "autres": ["Isabelle Roptin-Saillant"] },
+      { "nom": "Lectures akashiques", "definition": "Une lecture intuitive proposée par la fondatrice du réseau.", "par": ["celine-andreo"] },
+      { "nom": "Énergétique", "definition": "Des soins qui travaillent sur l'énergie de la personne.", "par": ["angelique-roland", "marie-laure-guille"] },
+      { "nom": "Méditation", "definition": "Revenir à soi, au calme, par l'attention.", "par": ["celine-andreo"] }
+    ] }
+]

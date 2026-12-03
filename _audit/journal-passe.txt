@@ -1,0 +1,16 @@
+… fichiers
+  fait en 0 s
+… mesures
+  16/195
+  42/195
+  65/195
+  91/195
+  121/195
+  143/195
+  166/195
+  fait en 240 s
+… mesures:balayage
+  fait en 46 s
+
+Échecs : 0 · À regarder : 17 · Non lancé : 0
+Rapport : /home/claude/auxameseveillees-maquette/_audit/rapport/rapport.md (passe 20261203-155722-complet-cible-partiel)

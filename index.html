@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aux Âmes Éveillées : le réseau des praticiennes de l&#39;éveil</title>
+<meta name="description" content="Trouver la bonne personne, le bon outil, le bon espace sur son chemin d&#39;éveil : praticiennes, domaines, rencontres et lexique de la 5D.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://auxameseveillees-maquette.vercel.app/">
+<style>:root{--fond:#F8F1EA;--texte:#1D2742;--voile-fond:#1D2742;--ouverture-fond:#1D2742;--menu-fond:#1D2742}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F8F1EA">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aux Âmes Éveillées">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Aux Âmes Éveillées : le réseau des praticiennes de l&#39;éveil">
+<meta property="og:description" content="Trouver la bonne personne, le bon outil, le bon espace sur son chemin d&#39;éveil : praticiennes, domaines, rencontres et lexique de la 5D.">
+<meta property="og:url" content="https://auxameseveillees-maquette.vercel.app/">
+<meta property="og:image" content="https://auxameseveillees-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aux Âmes Éveillées : un lac de montagne à l&#39;heure bleue, avant l&#39;aube">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Aux Âmes Éveillées","slogan":"1er réseau 5D","url":"https://auxameseveillees-maquette.vercel.app/","email":"contact@auxameseveillees.fr","telephone":"+33675525525","address":{"@type":"PostalAddress","streetAddress":"3 avenue de la Mandallaz","postalCode":"74000","addressLocality":"Annecy","addressCountry":"FR"},"founder":{"@type":"Person","name":"Céline Andreo"},"description":"Réseau de praticiennes qui accompagnent l'éveil de conscience : annuaire, domaines, lexique et rencontres."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="symbole voile-symbole" viewBox="28 12 474 790" aria-hidden="true" focusable="false"><g class="symbole-rayons" fill="none" stroke="currentColor" stroke-width="5"><line x1="179.0" y1="220.0" x2="63.0" y2="220.0"/><line x1="172.8" y1="202.1" x2="94.3" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="185.4" y1="187.9" x2="78.2" y2="143.5"/><line x1="186.5" y1="168.9" x2="120.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="203.6" y1="160.6" x2="121.6" y2="78.6"/><line x1="211.9" y1="143.5" x2="167.4" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="230.9" y1="142.4" x2="186.5" y2="35.2"/><line x1="245.1" y1="129.8" x2="229.4" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="263.0" y1="136.0" x2="263.0" y2="20.0"/><line x1="280.9" y1="129.8" x2="296.6" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="295.1" y1="142.4" x2="339.5" y2="35.2"/><line x1="314.1" y1="143.5" x2="358.6" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="322.4" y1="160.6" x2="404.4" y2="78.6"/><line x1="339.5" y1="168.9" x2="406.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="340.6" y1="187.9" x2="447.8" y2="143.5"/><line x1="353.2" y1="202.1" x2="431.7" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="347.0" y1="220.0" x2="463.0" y2="220.0"/></g><g class="symbole-axe" fill="none" stroke="currentColor" stroke-width="6"><line x1="263" y1="238" x2="263" y2="304"/><circle cx="263" cy="325" r="21"/><line x1="263" y1="346" x2="263" y2="385"/><circle cx="263" cy="425" r="40" stroke-width="7"/><line x1="263" y1="465" x2="263" y2="502"/><line x1="263" y1="638" x2="263" y2="762"/><path d="M58 666 Q263 858 468 666"/></g><g class="symbole-pleins" fill="currentColor"><circle class="symbole-point" cx="263" cy="220" r="18"/><circle class="symbole-disque" cx="263" cy="570" r="68"/><circle cx="43" cy="688" r="6"/><circle cx="105" cy="742" r="6"/><circle cx="181" cy="776" r="6"/><circle cx="263" cy="790" r="6"/><circle cx="345" cy="776" r="6"/><circle cx="421" cy="742" r="6"/><circle cx="482" cy="688" r="6"/></g></svg><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <span class="ouverture-etoiles" aria-hidden="true"></span>
+  <span class="ouverture-logo" data-ouverture-objet><svg class="symbole ouverture-symbole" viewBox="28 12 474 790" aria-hidden="true" focusable="false"><g class="symbole-rayons" fill="none" stroke="currentColor" stroke-width="5"><line x1="179.0" y1="220.0" x2="63.0" y2="220.0"/><line x1="172.8" y1="202.1" x2="94.3" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="185.4" y1="187.9" x2="78.2" y2="143.5"/><line x1="186.5" y1="168.9" x2="120.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="203.6" y1="160.6" x2="121.6" y2="78.6"/><line x1="211.9" y1="143.5" x2="167.4" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="230.9" y1="142.4" x2="186.5" y2="35.2"/><line x1="245.1" y1="129.8" x2="229.4" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="263.0" y1="136.0" x2="263.0" y2="20.0"/><line x1="280.9" y1="129.8" x2="296.6" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="295.1" y1="142.4" x2="339.5" y2="35.2"/><line x1="314.1" y1="143.5" x2="358.6" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="322.4" y1="160.6" x2="404.4" y2="78.6"/><line x1="339.5" y1="168.9" x2="406.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="340.6" y1="187.9" x2="447.8" y2="143.5"/><line x1="353.2" y1="202.1" x2="431.7" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="347.0" y1="220.0" x2="463.0" y2="220.0"/></g><g class="symbole-axe" fill="none" stroke="currentColor" stroke-width="6"><line x1="263" y1="238" x2="263" y2="304"/><circle cx="263" cy="325" r="21"/><line x1="263" y1="346" x2="263" y2="385"/><circle cx="263" cy="425" r="40" stroke-width="7"/><line x1="263" y1="465" x2="263" y2="502"/><line x1="263" y1="638" x2="263" y2="762"/><path d="M58 666 Q263 858 468 666"/></g><g class="symbole-pleins" fill="currentColor"><circle class="symbole-point" cx="263" cy="220" r="18"/><circle class="symbole-disque" cx="263" cy="570" r="68"/><circle cx="43" cy="688" r="6"/><circle cx="105" cy="742" r="6"/><circle cx="181" cy="776" r="6"/><circle cx="263" cy="790" r="6"/><circle cx="345" cy="776" r="6"/><circle cx="421" cy="742" r="6"/><circle cx="482" cy="688" r="6"/></g></svg></span>
+  <p class="ouverture-nom">Aux Âmes Éveillées</p>
+  <p class="ouverture-ligne">1er réseau 5D</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Aux Âmes Éveillées" data-libelle="Accueil" aria-current="page">
+      <svg class="symbole entete-symbole" viewBox="28 12 474 790" aria-hidden="true" focusable="false"><g class="symbole-rayons" fill="none" stroke="currentColor" stroke-width="5"><line x1="179.0" y1="220.0" x2="63.0" y2="220.0"/><line x1="172.8" y1="202.1" x2="94.3" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="185.4" y1="187.9" x2="78.2" y2="143.5"/><line x1="186.5" y1="168.9" x2="120.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="203.6" y1="160.6" x2="121.6" y2="78.6"/><line x1="211.9" y1="143.5" x2="167.4" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="230.9" y1="142.4" x2="186.5" y2="35.2"/><line x1="245.1" y1="129.8" x2="229.4" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="263.0" y1="136.0" x2="263.0" y2="20.0"/><line x1="280.9" y1="129.8" x2="296.6" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="295.1" y1="142.4" x2="339.5" y2="35.2"/><line x1="314.1" y1="143.5" x2="358.6" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="322.4" y1="160.6" x2="404.4" y2="78.6"/><line x1="339.5" y1="168.9" x2="406.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="340.6" y1="187.9" x2="447.8" y2="143.5"/><line x1="353.2" y1="202.1" x2="431.7" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="347.0" y1="220.0" x2="463.0" y2="220.0"/></g><g class="symbole-axe" fill="none" stroke="currentColor" stroke-width="6"><line x1="263" y1="238" x2="263" y2="304"/><circle cx="263" cy="325" r="21"/><line x1="263" y1="346" x2="263" y2="385"/><circle cx="263" cy="425" r="40" stroke-width="7"/><line x1="263" y1="465" x2="263" y2="502"/><line x1="263" y1="638" x2="263" y2="762"/><path d="M58 666 Q263 858 468 666"/></g><g class="symbole-pleins" fill="currentColor"><circle class="symbole-point" cx="263" cy="220" r="18"/><circle class="symbole-disque" cx="263" cy="570" r="68"/><circle cx="43" cy="688" r="6"/><circle cx="105" cy="742" r="6"/><circle cx="181" cy="776" r="6"/><circle cx="263" cy="790" r="6"/><circle cx="345" cy="776" r="6"/><circle cx="421" cy="742" r="6"/><circle cx="482" cy="688" r="6"/></g></svg><span class="entete-nom">Aux Âmes <span>Éveillées</span></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/praticiennes" data-libelle="Praticiennes">Praticiennes</a></li><li><a href="/domaines" data-libelle="Les cinq domaines">Les cinq domaines</a></li><li><a href="/agenda" data-libelle="Agenda">Agenda</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Nous écrire</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/praticiennes" class="menu-lien" data-libelle="Praticiennes">Praticiennes</a></li><li style="--i:2"><a href="/domaines" class="menu-lien" data-libelle="Les cinq domaines">Les cinq domaines</a></li><li style="--i:3"><a href="/agenda" class="menu-lien" data-libelle="Agenda">Agenda</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33675525525">Appeler 06 75 52 55 25</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran" id="debut">
+  <figure class="media ouv-media" data-grok data-fx="onde" style="--cadrage:66% 48%;--cadrage-mobile:64% 49%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1280.webp 1280w, /assets/images/grok/accueil-ouverture-1920.webp 1920w" sizes="100vw" alt="Lac de montagne à l&#39;heure bleue, juste avant l&#39;aube" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="ouv-contenu conteneur">
+    <p class="ouv-surtitre masque-ecran-bas" data-anime="gsap">Aux Âmes Éveillées · 1er réseau 5D</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">À la rencontre de soi</span></h1>
+    <p class="ouv-texte masque-ecran-tres-bas" data-anime="gsap">Qui suis-je ? Quelle est ma mission de vie ? Pourquoi mon évolution bloque-t-elle ? Le réseau vous aide à trouver la bonne personne, le bon outil, le bon espace.</p>
+    <p class="ouv-actions" data-anime="gsap">
+      <a href="/praticiennes" class="bouton" data-libelle="Praticiennes" data-action-principale data-survol="magnetique">Trouver ma praticienne</a>
+      <span class="ouv-info" data-info-cle data-prochain-20>Happy 20&#39;s : tous les 20 du mois, à 20 h</span>
+    </p>
+  </div>
+  <div class="ouv-soleil" data-iris-centre aria-hidden="true">
+    <span class="ouv-lueur" data-effet="lueur" data-souris></span>
+    <svg class="symbole ouv-symbole" viewBox="28 12 474 790" aria-hidden="true" focusable="false"><g class="symbole-rayons" fill="none" stroke="currentColor" stroke-width="5"><line x1="179.0" y1="220.0" x2="63.0" y2="220.0"/><line x1="172.8" y1="202.1" x2="94.3" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="185.4" y1="187.9" x2="78.2" y2="143.5"/><line x1="186.5" y1="168.9" x2="120.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="203.6" y1="160.6" x2="121.6" y2="78.6"/><line x1="211.9" y1="143.5" x2="167.4" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="230.9" y1="142.4" x2="186.5" y2="35.2"/><line x1="245.1" y1="129.8" x2="229.4" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="263.0" y1="136.0" x2="263.0" y2="20.0"/><line x1="280.9" y1="129.8" x2="296.6" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="295.1" y1="142.4" x2="339.5" y2="35.2"/><line x1="314.1" y1="143.5" x2="358.6" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="322.4" y1="160.6" x2="404.4" y2="78.6"/><line x1="339.5" y1="168.9" x2="406.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="340.6" y1="187.9" x2="447.8" y2="143.5"/><line x1="353.2" y1="202.1" x2="431.7" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="347.0" y1="220.0" x2="463.0" y2="220.0"/></g><g class="symbole-axe" fill="none" stroke="currentColor" stroke-width="6"><line x1="263" y1="238" x2="263" y2="304"/><circle cx="263" cy="325" r="21"/><line x1="263" y1="346" x2="263" y2="385"/><circle cx="263" cy="425" r="40" stroke-width="7"/><line x1="263" y1="465" x2="263" y2="502"/><line x1="263" y1="638" x2="263" y2="762"/><path d="M58 666 Q263 858 468 666"/></g><g class="symbole-pleins" fill="currentColor"><circle class="symbole-point" cx="263" cy="220" r="18"/><circle class="symbole-disque" cx="263" cy="570" r="68"/><circle cx="43" cy="688" r="6"/><circle cx="105" cy="742" r="6"/><circle cx="181" cy="776" r="6"/><circle cx="263" cy="790" r="6"/><circle cx="345" cy="776" r="6"/><circle cx="421" cy="742" r="6"/><circle cx="482" cy="688" r="6"/></g></svg>
+  </div>
+</section>
+<section class="ame" id="ame">
+  <figure class="media ame-media" data-grok data-anime="rideau" style="--cadrage:50% 45%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/accueil-ame-1600.webp" srcset="/assets/images/grok/accueil-ame-1024.webp 1024w, /assets/images/grok/accueil-ame-1168.webp 1168w, /assets/images/grok/accueil-ame-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 42vw" alt="Une femme de dos, enveloppée d&#39;un châle, face au lac au lever du jour" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="ame-texte">
+    <h2 data-anime="lignes">Qu&#39;est-ce qu&#39;une âme éveillée ?</h2>
+    <p class="ame-grand" data-anime>Une âme qui a commencé à se libérer de ses blessures et des injonctions familiales ou sociales, qui se sent reliée au monde et cherche à vivre en accord avec elle-même.</p>
+    <p data-anime>Le chemin de l&#39;éveil mène vers l&#39;authenticité, vers le « Soi ultime ». Chaque pas compte : chacun de nos gestes touche le monde.</p>
+    <div class="ame-incarner" data-anime>
+      <p class="ame-incarner-titre">Incarner les changements</p>
+      <p>Le réseau est un lieu d&#39;échange et de connaissance pour celles et ceux qui cheminent : des accompagnantes, des techniques d&#39;introspection, des lieux.</p>
+    </div>
+  </div>
+</section>
+<section class="aube" id="aube" data-moment data-scene data-entete-cache aria-labelledby="aube-titre">
+  <div class="aube-cadre" data-collant>
+    <div class="aube-scene" aria-hidden="true">
+      <div class="ciel ciel--nuit"></div><div class="ciel ciel--bleue"></div><div class="ciel ciel--aurore"></div><div class="ciel ciel--jour"></div>
+      <svg class="aube-etoiles" width="100%" height="100%"><circle cx="0.00%" cy="0.00%" r="0.90" style="--d:0s"/><circle cx="73.13%" cy="48.70%" r="1.35" style="--d:0.4s"/><circle cx="46.26%" cy="45.40%" r="1.80" style="--d:0.8s"/><circle cx="19.39%" cy="42.10%" r="2.25" style="--d:1.2000000000000002s"/><circle cx="92.52%" cy="38.80%" r="0.90" style="--d:1.6s"/><circle cx="65.65%" cy="35.50%" r="1.35" style="--d:2s"/><circle cx="38.78%" cy="32.20%" r="1.80" style="--d:2.4000000000000004s"/><circle cx="11.91%" cy="3.90%" r="2.25" style="--d:2.8000000000000003s"/><circle cx="85.04%" cy="0.60%" r="0.90" style="--d:3.2s"/><circle cx="58.17%" cy="49.30%" r="1.35" style="--d:0s"/><circle cx="31.30%" cy="46.00%" r="1.80" style="--d:0.4s"/><circle cx="4.43%" cy="42.70%" r="2.25" style="--d:0.8s"/><circle cx="77.56%" cy="39.40%" r="0.90" style="--d:1.2000000000000002s"/><circle cx="50.69%" cy="36.10%" r="1.35" style="--d:1.6s"/><circle cx="23.82%" cy="7.80%" r="1.80" style="--d:2s"/><circle cx="96.95%" cy="4.50%" r="2.25" style="--d:2.4000000000000004s"/><circle cx="70.08%" cy="1.20%" r="0.90" style="--d:2.8000000000000003s"/><circle cx="43.21%" cy="49.90%" r="1.35" style="--d:3.2s"/><circle cx="16.34%" cy="46.60%" r="1.80" style="--d:0s"/><circle cx="89.47%" cy="43.30%" r="2.25" style="--d:0.4s"/><circle cx="62.60%" cy="40.00%" r="0.90" style="--d:0.8s"/><circle cx="35.73%" cy="11.70%" r="1.35" style="--d:1.2000000000000002s"/><circle cx="8.86%" cy="8.40%" r="1.80" style="--d:1.6s"/><circle cx="81.99%" cy="5.10%" r="2.25" style="--d:2s"/><circle cx="55.12%" cy="1.80%" r="0.90" style="--d:2.4000000000000004s"/><circle cx="28.25%" cy="50.50%" r="1.35" style="--d:2.8000000000000003s"/><circle cx="1.38%" cy="47.20%" r="1.80" style="--d:3.2s"/><circle cx="74.51%" cy="43.90%" r="2.25" style="--d:0s"/><circle cx="47.64%" cy="15.60%" r="0.90" style="--d:0.4s"/><circle cx="20.77%" cy="12.30%" r="1.35" style="--d:0.8s"/><circle cx="93.90%" cy="9.00%" r="1.80" style="--d:1.2000000000000002s"/><circle cx="67.03%" cy="5.70%" r="2.25" style="--d:1.6s"/><circle cx="40.16%" cy="2.40%" r="0.90" style="--d:2s"/><circle cx="13.29%" cy="51.10%" r="1.35" style="--d:2.4000000000000004s"/><circle cx="86.42%" cy="47.80%" r="1.80" style="--d:2.8000000000000003s"/><circle cx="59.55%" cy="19.50%" r="2.25" style="--d:3.2s"/><circle cx="32.68%" cy="16.20%" r="0.90" style="--d:0s"/><circle cx="5.81%" cy="12.90%" r="1.35" style="--d:0.4s"/><circle cx="78.94%" cy="9.60%" r="1.80" style="--d:0.8s"/><circle cx="52.07%" cy="6.30%" r="2.25" style="--d:1.2000000000000002s"/><circle cx="25.20%" cy="3.00%" r="0.90" style="--d:1.6s"/><circle cx="98.33%" cy="51.70%" r="1.35" style="--d:2s"/><circle cx="71.46%" cy="23.40%" r="1.80" style="--d:2.4000000000000004s"/><circle cx="44.59%" cy="20.10%" r="2.25" style="--d:2.8000000000000003s"/><circle cx="17.72%" cy="16.80%" r="0.90" style="--d:3.2s"/><circle cx="90.85%" cy="13.50%" r="1.35" style="--d:0s"/></svg>
+      <div class="aube-soleil" data-effet="aube"><span class="aube-halo"></span><svg class="aube-rayons" viewBox="43 0 440 440" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="5"><line x1="179.0" y1="220.0" x2="63.0" y2="220.0"/><line x1="172.8" y1="202.1" x2="94.3" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="185.4" y1="187.9" x2="78.2" y2="143.5"/><line x1="186.5" y1="168.9" x2="120.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="203.6" y1="160.6" x2="121.6" y2="78.6"/><line x1="211.9" y1="143.5" x2="167.4" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="230.9" y1="142.4" x2="186.5" y2="35.2"/><line x1="245.1" y1="129.8" x2="229.4" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="263.0" y1="136.0" x2="263.0" y2="20.0"/><line x1="280.9" y1="129.8" x2="296.6" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="295.1" y1="142.4" x2="339.5" y2="35.2"/><line x1="314.1" y1="143.5" x2="358.6" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="322.4" y1="160.6" x2="404.4" y2="78.6"/><line x1="339.5" y1="168.9" x2="406.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="340.6" y1="187.9" x2="447.8" y2="143.5"/><line x1="353.2" y1="202.1" x2="431.7" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="347.0" y1="220.0" x2="463.0" y2="220.0"/></g><g fill="none" stroke="currentColor" stroke-width="5" transform="rotate(180 263 220)"><line x1="179.0" y1="220.0" x2="63.0" y2="220.0"/><line x1="172.8" y1="202.1" x2="94.3" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="185.4" y1="187.9" x2="78.2" y2="143.5"/><line x1="186.5" y1="168.9" x2="120.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="203.6" y1="160.6" x2="121.6" y2="78.6"/><line x1="211.9" y1="143.5" x2="167.4" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="230.9" y1="142.4" x2="186.5" y2="35.2"/><line x1="245.1" y1="129.8" x2="229.4" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="263.0" y1="136.0" x2="263.0" y2="20.0"/><line x1="280.9" y1="129.8" x2="296.6" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="295.1" y1="142.4" x2="339.5" y2="35.2"/><line x1="314.1" y1="143.5" x2="358.6" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="322.4" y1="160.6" x2="404.4" y2="78.6"/><line x1="339.5" y1="168.9" x2="406.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="340.6" y1="187.9" x2="447.8" y2="143.5"/><line x1="353.2" y1="202.1" x2="431.7" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="347.0" y1="220.0" x2="463.0" y2="220.0"/></g></svg><span class="aube-disque"></span></div>
+      <svg class="aube-monts" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice">
+        <path class="mont mont--loin" fill="currentColor" d="M0 230 L120 170 L210 196 L330 120 L430 168 L520 140 L640 86 L760 150 L880 122 L1000 170 L1090 118 L1210 64 L1330 140 L1450 112 L1600 176 L1600 420 L0 420Z"/>
+        <path class="mont mont--moyen" fill="currentColor" d="M0 290 L140 232 L260 262 L380 206 L520 268 L660 224 L800 276 L940 238 L1080 286 L1200 250 L1340 290 L1470 246 L1600 280 L1600 420 L0 420Z"/>
+        <path class="mont mont--pres" fill="currentColor" d="M0 330 C 180 300 300 318 460 304 S 780 330 960 316 S 1300 300 1600 322 L1600 420 L0 420Z"/>
+      </svg>
+      <div class="aube-brume"></div>
+      <div class="aube-lac"><span class="aube-reflet"></span><span class="aube-rides"></span></div>
+    </div>
+    <div class="aube-panneau">
+      <p class="aube-surtitre">Les cinq domaines</p>
+      <h2 class="aube-prendre" id="aube-titre">Prendre soin de</h2>
+      <div class="aube-paliers">
+        <article class="palier actif" data-palier="0">
+          <h3 class="palier-titre">votre corps</h3>
+          <p class="palier-intro">Massage, respiration, relaxation : le corps d&#39;abord.</p>
+          <p class="palier-label masque-ecran-tres-bas">Pratiques</p>
+          <ul class="puces masque-ecran-tres-bas"><li>Janzu</li><li>Massage métamorphique</li><li>Massage</li><li>Réflexologie</li><li>Psychothérapie</li></ul>
+          <p class="palier-label">Avec</p>
+          <ul class="palier-avec"><li><a href="/praticiennes?praticienne=celine-andreo" data-libelle="Praticiennes">Céline</a></li><li><a href="/praticiennes?praticienne=isabelle-marini" data-libelle="Praticiennes">Isabelle</a></li><li><a href="/praticiennes?praticienne=audrey-cinti" data-libelle="Praticiennes">Audrey</a></li><li><a href="/praticiennes?praticienne=sarah-depigny" data-libelle="Praticiennes">Sarah</a></li><li><a href="/praticiennes?praticienne=marie-laure-guille" data-libelle="Praticiennes">Marie-Laure</a></li><li><a href="/praticiennes?praticienne=angelique-roland" data-libelle="Praticiennes">Angélique</a></li></ul>
+          <p class="palier-lien"><a href="/domaines#corps" class="lien-fleche" data-libelle="Les cinq domaines">Voir le domaine</a></p>
+        </article><article class="palier" data-palier="1">
+          <h3 class="palier-titre">votre lieu de vie</h3>
+          <p class="palier-intro">La maison, le jardin, le travail, les bêtes et les plantes.</p>
+          <p class="palier-label masque-ecran-tres-bas">Pratiques</p>
+          <ul class="puces masque-ecran-tres-bas"><li>Feng shui</li></ul>
+          <p class="palier-label">Avec</p>
+          <ul class="palier-avec"><li><a href="/praticiennes?praticienne=marie-laure-guille" data-libelle="Praticiennes">Marie-Laure</a></li></ul>
+          <p class="palier-lien"><a href="/domaines#lieu" class="lien-fleche" data-libelle="Les cinq domaines">Voir le domaine</a></p>
+        </article><article class="palier" data-palier="2">
+          <h3 class="palier-titre">votre alimentation</h3>
+          <p class="palier-intro">Ce qui nourrit le corps, et ce qui nourrit l&#39;âme.</p>
+          <p class="palier-label masque-ecran-tres-bas">Pratiques</p>
+          <ul class="puces masque-ecran-tres-bas"><li>Naturopathie</li><li>Hydrothérapie</li><li>Phytothérapie</li><li>Équilibrage alimentaire</li></ul>
+          <p class="palier-label">Avec</p>
+          <ul class="palier-avec"><li><a href="/praticiennes?praticienne=marie-laure-guille" data-libelle="Praticiennes">Marie-Laure</a></li></ul>
+          <p class="palier-lien"><a href="/domaines#alimentation" class="lien-fleche" data-libelle="Les cinq domaines">Voir le domaine</a></p>
+        </article><article class="palier" data-palier="3">
+          <h3 class="palier-titre">votre mission de vie</h3>
+          <p class="palier-intro">Trouver sa voie, ou changer de direction.</p>
+          <p class="palier-label masque-ecran-tres-bas">Pratiques</p>
+          <ul class="puces masque-ecran-tres-bas"><li>Coaching de vie</li><li>Constellations familiales</li><li>PNL</li><li>Psychothérapie</li></ul>
+          <p class="palier-label">Avec</p>
+          <ul class="palier-avec"><li><a href="/praticiennes?praticienne=celine-andreo" data-libelle="Praticiennes">Céline</a></li><li><a href="/praticiennes?praticienne=isabelle-marini" data-libelle="Praticiennes">Isabelle</a></li><li><a href="/praticiennes?praticienne=audrey-cinti" data-libelle="Praticiennes">Audrey</a></li><li><a href="/praticiennes?praticienne=sarah-depigny" data-libelle="Praticiennes">Sarah</a></li><li><a href="/praticiennes?praticienne=marie-laure-guille" data-libelle="Praticiennes">Marie-Laure</a></li><li><a href="/praticiennes?praticienne=angelique-roland" data-libelle="Praticiennes">Angélique</a></li></ul>
+          <p class="palier-lien"><a href="/domaines#mission" class="lien-fleche" data-libelle="Les cinq domaines">Voir le domaine</a></p>
+        </article><article class="palier" data-palier="4">
+          <h3 class="palier-titre">votre spiritualité</h3>
+          <p class="palier-intro">Méditation, énergétique, chamanisme : s&#39;aligner avec son cœur.</p>
+          <p class="palier-label masque-ecran-tres-bas">Pratiques</p>
+          <ul class="puces masque-ecran-tres-bas"><li>Chamanisme</li><li>Lectures akashiques</li><li>Énergétique</li><li>Méditation</li></ul>
+          <p class="palier-label">Avec</p>
+          <ul class="palier-avec"><li><a href="/praticiennes?praticienne=celine-andreo" data-libelle="Praticiennes">Céline</a></li><li><a href="/praticiennes?praticienne=audrey-cinti" data-libelle="Praticiennes">Audrey</a></li><li><a href="/praticiennes?praticienne=marie-laure-guille" data-libelle="Praticiennes">Marie-Laure</a></li><li><a href="/praticiennes?praticienne=angelique-roland" data-libelle="Praticiennes">Angélique</a></li></ul>
+          <p class="palier-lien"><a href="/domaines#spiritualite" class="lien-fleche" data-libelle="Les cinq domaines">Voir le domaine</a></p>
+        </article>
+      </div>
+    </div>
+    <nav class="aube-rail" aria-label="Les cinq domaines">
+      <ol><li><button type="button" data-aube-aller="0" aria-current="step"><span class="rail-rond rail-rond--0"></span><span class="rail-nom">votre corps</span></button></li><li><button type="button" data-aube-aller="1"><span class="rail-rond rail-rond--1"></span><span class="rail-nom">votre lieu de vie</span></button></li><li><button type="button" data-aube-aller="2"><span class="rail-rond rail-rond--2"></span><span class="rail-nom">votre alimentation</span></button></li><li><button type="button" data-aube-aller="3"><span class="rail-rond rail-rond--3"></span><span class="rail-nom">votre mission de vie</span></button></li><li><button type="button" data-aube-aller="4"><span class="rail-rond rail-rond--4"></span><span class="rail-nom">votre spiritualité</span></button></li></ol>
+    </nav>
+  </div>
+</section>
+<section class="equipe" id="praticiennes">
+  <div class="conteneur equipe-tete">
+    <h2 data-anime="lignes">Les praticiennes du réseau</h2>
+    <p data-anime>Annecy, Chambéry, Fayence, Fort-de-France : chacune avec ses outils, toutes reliées par le réseau.</p>
+  </div>
+  <ul class="conteneur equipe-grille" data-anime="cascade">
+    <li class="equipe-carte">
+      <a href="/praticiennes?praticienne=celine-andreo" data-libelle="Praticiennes" aria-label="Ouvrir la fiche de Céline Andreo" data-survol="incline" data-survol-force="4">
+        <figure class="media equipe-photo" style="--cadrage:50% 30%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/celine-andreo-480.webp" srcset="/assets/images/celine-andreo-480.webp 480w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="equipe-nom">Céline Andreo</span>
+        <span class="equipe-metier">Thérapeute psycho-corporelle, accompagnement chamanique</span>
+        <span class="equipe-ville">Annecy</span>
+      </a>
+    </li><li class="equipe-carte">
+      <a href="/praticiennes?praticienne=isabelle-marini" data-libelle="Praticiennes" aria-label="Ouvrir la fiche de Isabelle Marini" data-survol="incline" data-survol-force="4">
+        <figure class="media equipe-photo" style="--cadrage:50% 30%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/isabelle-marini-480.webp" srcset="/assets/images/isabelle-marini-480.webp 480w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="equipe-nom">Isabelle Marini</span>
+        <span class="equipe-metier">Praticienne en thérapies émotionnelles</span>
+        <span class="equipe-ville">Fayence</span>
+      </a>
+    </li><li class="equipe-carte">
+      <a href="/praticiennes?praticienne=audrey-cinti" data-libelle="Praticiennes" aria-label="Ouvrir la fiche de Audrey Cinti" data-survol="incline" data-survol-force="4">
+        <figure class="media equipe-photo" style="--cadrage:50% 30%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/audrey-cinti-480.webp" srcset="/assets/images/audrey-cinti-480.webp 480w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="equipe-nom">Audrey Cinti</span>
+        <span class="equipe-metier">Constellatrice familiale</span>
+        <span class="equipe-ville">Annecy</span>
+      </a>
+    </li><li class="equipe-carte">
+      <a href="/praticiennes?praticienne=sarah-depigny" data-libelle="Praticiennes" aria-label="Ouvrir la fiche de Sarah Depigny" data-survol="incline" data-survol-force="4">
+        <figure class="media equipe-photo" style="--cadrage:50% 30%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/sarah-depigny-480.webp" srcset="/assets/images/sarah-depigny-480.webp 480w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="equipe-nom">Sarah Depigny</span>
+        <span class="equipe-metier">Coach de vie</span>
+        <span class="equipe-ville">Fort-de-France</span>
+      </a>
+    </li><li class="equipe-carte">
+      <a href="/praticiennes?praticienne=marie-laure-guille" data-libelle="Praticiennes" aria-label="Ouvrir la fiche de Marie-Laure Guille" data-survol="incline" data-survol-force="4">
+        <figure class="media equipe-photo" style="--cadrage:50% 30%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/marie-laure-guille-480.webp" srcset="/assets/images/marie-laure-guille-480.webp 480w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="equipe-nom">Marie-Laure Guille</span>
+        <span class="equipe-metier">Coach intuitive et sophrologue</span>
+        <span class="equipe-ville">Chambéry</span>
+      </a>
+    </li><li class="equipe-carte">
+      <a href="/praticiennes?praticienne=angelique-roland" data-libelle="Praticiennes" aria-label="Ouvrir la fiche de Angélique Roland" data-survol="incline" data-survol-force="4">
+        <figure class="media equipe-photo" style="--cadrage:50% 30%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/angelique-roland-480.webp" srcset="/assets/images/angelique-roland-480.webp 480w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="480" height="601" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="equipe-nom">Angélique Roland</span>
+        <span class="equipe-metier">Réflexologue et thérapeute</span>
+        <span class="equipe-ville">Annecy</span>
+      </a>
+    </li>
+  </ul>
+  <p class="conteneur equipe-action"><a href="/praticiennes" class="bouton bouton--contour" data-libelle="Praticiennes">Voir l&#39;annuaire</a></p>
+</section>
+<section class="rdv" id="rendez-vous">
+  <div class="conteneur rdv-grille">
+    <div class="rdv-date" data-anime>
+      <p class="rdv-nom">Happy 20's</p>
+      <p class="rdv-jour" aria-hidden="true">20</p>
+      <p class="rdv-quand"><span data-prochain-20-court>Tous les 20 du mois</span> à 20 h</p>
+    </div>
+    <div class="rdv-texte">
+      <h2 data-anime="lignes">Se retrouver</h2>
+      <p data-anime>Un temps pour se voir, partager et échanger, et grignoter de bonnes petites choses.</p>
+      <div class="rdv-carte" data-anime>
+        <p class="rdv-carte-titre">Séances avec Céline Andreo</p>
+        <p>Jeudi matin et samedi après-midi, sur rendez-vous, au Centre POéZI à Annecy.</p>
+      </div>
+      <p data-anime><a href="/agenda" class="bouton bouton--clair" data-libelle="Agenda">Tout l&#39;agenda</a></p>
+    </div>
+  </div>
+</section>
+<section class="mots" id="mots">
+  <div class="conteneur">
+    <div class="mots-tete">
+      <h2 data-anime="lignes">Les mots de la 5D</h2>
+      <p data-anime>Le lexique du réseau compte une centaine de mots, des « accords toltèques » au « zen ». Trois pour commencer.</p>
+    </div>
+    <dl class="mots-liste" data-anime="cascade">
+      <div class="mot"><dt>Ancrage</dt><dd>Être présent à son corps, confiant et stable : le point de départ pour s&#39;élever.</dd></div><div class="mot"><dt>Croyance limitante</dt><dd>Une idée fausse que l&#39;on a sur soi-même, et qui freine son évolution.</dd></div><div class="mot"><dt>Conscience</dt><dd>La capacité de se percevoir, de penser, d&#39;agir et de se transformer soi-même.</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="reseau" id="reseau">
+  <div class="conteneur reseau-grille">
+    <figure class="media reseau-photo" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 30%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/celine-andreo-480.webp" srcset="/assets/images/celine-andreo-480.webp 480w" sizes="(max-width: 760px) 60vw, 28vw" alt="Fondatrice : Céline Andreo" width="480" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="reseau-texte">
+      <h2 data-anime="lignes">« Créer du lien, quelle plus jolie mission ? »</h2>
+      <p data-anime>Céline Andreo a créé Aux Âmes Éveillées pour relier celles et ceux qui cheminent et celles et ceux qui les accompagnent. Vingt ans de communication et d&#39;événementiel, quatre langues, dix ans de chemin personnel.</p>
+      <p class="reseau-actions" data-anime>
+        <a href="/contact?sujet=rejoindre#ecrire" class="bouton" data-libelle="Contact">Rejoindre le réseau</a>
+        <a href="/praticiennes?praticienne=celine-andreo" class="lien-fleche" data-libelle="Praticiennes">Sa fiche</a>
+      </p>
+    </div>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-media" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:60% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-appel-mobile-640.webp 640w, /assets/images/grok/accueil-appel-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w, /assets/images/grok/accueil-appel-2560.webp 2560w" sizes="100vw" alt="Le lac en plein matin, soleil levé au-dessus des montagnes" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="appel-contenu conteneur">
+    <h2 class="appel-titre" data-anime="lignes">Belle route !</h2>
+    <p data-anime>Trouvez la praticienne qui vous correspond, ou écrivez-nous pour en savoir plus.</p>
+    <p class="appel-actions" data-anime>
+      <a href="/praticiennes" class="bouton" data-libelle="Praticiennes">Trouver ma praticienne</a>
+      <a href="/contact#ecrire" class="bouton bouton--contour" data-libelle="Contact">Nous écrire</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <svg class="symbole pied-symbole" viewBox="28 12 474 790" aria-hidden="true" focusable="false"><g class="symbole-rayons" fill="none" stroke="currentColor" stroke-width="5"><line x1="179.0" y1="220.0" x2="63.0" y2="220.0"/><line x1="172.8" y1="202.1" x2="94.3" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="185.4" y1="187.9" x2="78.2" y2="143.5"/><line x1="186.5" y1="168.9" x2="120.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="203.6" y1="160.6" x2="121.6" y2="78.6"/><line x1="211.9" y1="143.5" x2="167.4" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="230.9" y1="142.4" x2="186.5" y2="35.2"/><line x1="245.1" y1="129.8" x2="229.4" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="263.0" y1="136.0" x2="263.0" y2="20.0"/><line x1="280.9" y1="129.8" x2="296.6" y2="51.3" stroke-dasharray="22 9 5 9"/><line x1="295.1" y1="142.4" x2="339.5" y2="35.2"/><line x1="314.1" y1="143.5" x2="358.6" y2="77.0" stroke-dasharray="22 9 5 9"/><line x1="322.4" y1="160.6" x2="404.4" y2="78.6"/><line x1="339.5" y1="168.9" x2="406.0" y2="124.4" stroke-dasharray="22 9 5 9"/><line x1="340.6" y1="187.9" x2="447.8" y2="143.5"/><line x1="353.2" y1="202.1" x2="431.7" y2="186.4" stroke-dasharray="22 9 5 9"/><line x1="347.0" y1="220.0" x2="463.0" y2="220.0"/></g><g class="symbole-axe" fill="none" stroke="currentColor" stroke-width="6"><line x1="263" y1="238" x2="263" y2="304"/><circle cx="263" cy="325" r="21"/><line x1="263" y1="346" x2="263" y2="385"/><circle cx="263" cy="425" r="40" stroke-width="7"/><line x1="263" y1="465" x2="263" y2="502"/><line x1="263" y1="638" x2="263" y2="762"/><path d="M58 666 Q263 858 468 666"/></g><g class="symbole-pleins" fill="currentColor"><circle class="symbole-point" cx="263" cy="220" r="18"/><circle class="symbole-disque" cx="263" cy="570" r="68"/><circle cx="43" cy="688" r="6"/><circle cx="105" cy="742" r="6"/><circle cx="181" cy="776" r="6"/><circle cx="263" cy="790" r="6"/><circle cx="345" cy="776" r="6"/><circle cx="421" cy="742" r="6"/><circle cx="482" cy="688" r="6"/></g></svg>
+      <p class="pied-nom">Aux Âmes Éveillées</p>
+      <p class="pied-signature">1er réseau 5D</p>
+    </div>
+    <div>
+      <p class="pied-titre">Coordonnées</p>
+      <p>Centre POéZI, 3 avenue de la Mandallaz, 74000 Annecy<br><a href="tel:+33675525525">06 75 52 55 25</a><br><a href="mailto:contact@auxameseveillees.fr">contact@auxameseveillees.fr</a></p>
+      <p class="pied-horaires">Du lundi au vendredi de 10 h à 17 h, le samedi de 10 h à 12 h</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/praticiennes" data-libelle="Praticiennes">Praticiennes</a></li><li><a href="/domaines" data-libelle="Les cinq domaines">Les cinq domaines</a></li><li><a href="/agenda" data-libelle="Agenda">Agenda</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p class="pied-precaution">Les praticiennes du réseau proposent un accompagnement de bien-être : il ne remplace pas un avis ni un traitement médical.</p>
+    <div class="pied-legal"><p>Mentions légales : à compléter</p><p id="confidentialite">Politique de confidentialité : à compléter</p></div>
+    <p>Maquette : les informations marquées « à compléter » seront fournies par le réseau.</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33675525525">Appeler</a>
+  <a class="bouton" href="/contact#ecrire" data-libelle="Contact">Nous écrire</a>
+</div>
+</body>
+</html>

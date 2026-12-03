@@ -1,0 +1,226 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Nous écrire",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette : les informations marquées « à compléter » seront fournies par le réseau.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "1er réseau 5D",
+    "signature": "1er réseau 5D",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "precaution": "Les praticiennes du réseau proposent un accompagnement de bien-être : il ne remplace pas un avis ni un traitement médical.",
+    "horaires": "Du lundi au vendredi de 10 h à 17 h, le samedi de 10 h à 12 h",
+    "suivre": "Suivre le réseau",
+    "credit": "Aux Âmes Éveillées · Annecy"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Aux Âmes Éveillées : le réseau des praticiennes de l'éveil",
+      "description": "Trouver la bonne personne, le bon outil, le bon espace sur son chemin d'éveil : praticiennes, domaines, rencontres et lexique de la 5D.",
+      "nav": "Accueil",
+      "partageAlt": "Aux Âmes Éveillées : un lac de montagne à l'heure bleue, avant l'aube",
+      "accroche": "À la rencontre de soi"
+    },
+    "praticiennes": {
+      "titre": "Les praticiennes du réseau : Aux Âmes Éveillées",
+      "description": "Six praticiennes à Annecy, Chambéry, Fayence et Fort-de-France : métiers, approches, coordonnées.",
+      "nav": "Praticiennes",
+      "partageAlt": "Les praticiennes du réseau Aux Âmes Éveillées",
+      "accroche": "Trouver la bonne personne"
+    },
+    "domaines": {
+      "titre": "Les cinq domaines : Aux Âmes Éveillées",
+      "description": "Votre corps, votre lieu de vie, votre alimentation, votre mission de vie, votre spiritualité : les pratiques et les praticiennes de chaque domaine.",
+      "nav": "Les cinq domaines",
+      "partageAlt": "Les cinq domaines du réseau Aux Âmes Éveillées",
+      "accroche": "Prendre soin de…"
+    },
+    "agenda": {
+      "titre": "Agenda et rencontres : Aux Âmes Éveillées",
+      "description": "Les Happy 20's, tous les 20 du mois à 20 h, les séances et les ateliers du réseau.",
+      "nav": "Agenda",
+      "partageAlt": "Une salle prête pour une rencontre du soir",
+      "accroche": "Se retrouver"
+    },
+    "contact": {
+      "titre": "Contact : Aux Âmes Éveillées",
+      "description": "Écrire au réseau, trouver une praticienne, rejoindre le réseau ou organiser un événement.",
+      "nav": "Contact",
+      "partageAlt": "Contacter Aux Âmes Éveillées",
+      "accroche": "Nous écrire"
+    },
+    "404": {
+      "titre": "Ce chemin n'existe pas : Aux Âmes Éveillées",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "ouverture": {
+      "surtitre": "Aux Âmes Éveillées · 1er réseau 5D",
+      "titre": "À la rencontre de soi",
+      "texte": "Qui suis-je ? Quelle est ma mission de vie ? Pourquoi mon évolution bloque-t-elle ? Le réseau vous aide à trouver la bonne personne, le bon outil, le bon espace.",
+      "action": "Trouver ma praticienne",
+      "info": "Happy 20's : tous les 20 du mois, à 20 h",
+      "alt": "Lac de montagne à l'heure bleue, juste avant l'aube"
+    },
+    "ame": {
+      "titre": "Qu'est-ce qu'une âme éveillée ?",
+      "texte1": "Une âme qui a commencé à se libérer de ses blessures et des injonctions familiales ou sociales, qui se sent reliée au monde et cherche à vivre en accord avec elle-même.",
+      "texte2": "Le chemin de l'éveil mène vers l'authenticité, vers le « Soi ultime ». Chaque pas compte : chacun de nos gestes touche le monde.",
+      "incarner": "Incarner les changements",
+      "incarnerTexte": "Le réseau est un lieu d'échange et de connaissance pour celles et ceux qui cheminent : des accompagnantes, des techniques d'introspection, des lieux.",
+      "alt": "Une femme de dos, enveloppée d'un châle, face au lac au lever du jour"
+    },
+    "aube": {
+      "surtitre": "Les cinq domaines",
+      "prendre": "Prendre soin de",
+      "consigne": "Descendez : le jour se lève sur chaque domaine.",
+      "pratiques": "Pratiques",
+      "avec": "Avec",
+      "personne": "Le réseau cherche encore sa praticienne",
+      "voir": "Voir le domaine",
+      "rail": "Aller au domaine"
+    },
+    "praticiennes": {
+      "titre": "Les praticiennes du réseau",
+      "texte": "Annecy, Chambéry, Fayence, Fort-de-France : chacune avec ses outils, toutes reliées par le réseau.",
+      "action": "Voir l'annuaire"
+    },
+    "rendezvous": {
+      "titre": "Se retrouver",
+      "texte": "Un temps pour se voir, partager et échanger, et grignoter de bonnes petites choses.",
+      "prochaine": "Tous les 20 du mois",
+      "heure": "à 20 h",
+      "seances": "Séances avec Céline Andreo",
+      "seancesTexte": "Jeudi matin et samedi après-midi, sur rendez-vous, au Centre POéZI à Annecy.",
+      "action": "Tout l'agenda"
+    },
+    "mots": {
+      "titre": "Les mots de la 5D",
+      "texte": "Le lexique du réseau compte une centaine de mots, des « accords toltèques » au « zen ». Trois pour commencer."
+    },
+    "reseau": {
+      "titre": "« Créer du lien, quelle plus jolie mission ? »",
+      "texte": "Céline Andreo a créé Aux Âmes Éveillées pour relier celles et ceux qui cheminent et celles et ceux qui les accompagnent. Vingt ans de communication et d'événementiel, quatre langues, dix ans de chemin personnel.",
+      "rejoindre": "Rejoindre le réseau",
+      "fiche": "Sa fiche"
+    },
+    "appel": {
+      "titre": "Belle route !",
+      "texte": "Trouvez la praticienne qui vous correspond, ou écrivez-nous pour en savoir plus.",
+      "action": "Trouver ma praticienne",
+      "ecrire": "Nous écrire",
+      "alt": "Le lac en plein matin, soleil levé au-dessus des montagnes"
+    }
+  },
+  "annuaire": {
+    "titre": "Les praticiennes",
+    "texte": "Six praticiennes, des Alpes à la Martinique. Choisissez un domaine ou une ville : la fiche de chacune donne ses approches et son numéro.",
+    "filtres": "Filtrer l'annuaire",
+    "domaine": "Domaine",
+    "ville": "Ville",
+    "tous": "Tous",
+    "toutes": "Toutes",
+    "resultat": "{n} praticienne(s)",
+    "aucune": "Aucune praticienne ne correspond encore à ces choix.",
+    "aucuneAction": "Vous pratiquez ? Rejoignez le réseau",
+    "ouvrir": "Ouvrir la fiche de {nom}",
+    "pratiques": "Approches",
+    "formations": "Formations",
+    "creneaux": "Créneaux",
+    "telephone": "Téléphone",
+    "email": "E-mail",
+    "fermer": "Fermer la fiche",
+    "tarifs": "Tarifs donnés par chaque praticienne au premier échange.",
+    "rejoindreTitre": "Vous accompagnez des âmes en chemin ?",
+    "rejoindreTexte": "Le réseau accueille les praticiennes et praticiens qui partagent sa vision. Écrivez-nous pour y figurer.",
+    "rejoindre": "Rejoindre le réseau",
+    "fondatrice": "Fondatrice"
+  },
+  "domainesPage": {
+    "surtitre": "Les cinq domaines",
+    "titre": "Prendre soin de…",
+    "texte": "Cinq domaines de la vie, pour trouver l'outil, la technique ou la praticienne qui vous correspond.",
+    "action": "Trouver une praticienne",
+    "pratiques": "Pratiques",
+    "praticiennes": "Praticiennes du domaine",
+    "aussi": "Aussi cité par le réseau",
+    "voirAnnuaire": "Voir ces praticiennes",
+    "rejoindre": "Rejoindre le réseau",
+    "alt": {
+      "corps": "Salle de soin au matin, table en lin et bol d'eau tiède",
+      "lieu": "Séjour clair d'une maison de montagne, fenêtre ouverte sur les sommets",
+      "alimentation": "Table en chêne au matin : herbes fraîches, carafe d'eau et légumes de saison",
+      "mission": "Sentier qui monte dans un alpage vers un col au lever du soleil",
+      "spiritualite": "Rocher au-dessus d'une mer de nuages au lever du soleil, une couverture et une tasse posées"
+    }
+  },
+  "agendaPage": {
+    "surtitre": "Agenda",
+    "titre": "Le prochain 20",
+    "texte": "Tous les 20 du mois, à 20 h : un temps pour se voir, partager et échanger.",
+    "action": "Réserver ma place",
+    "info": "Renseignements au 06 75 52 55 25",
+    "mois": "Ce mois-ci",
+    "reguliers": "Toute l'année",
+    "passes": "Déjà vécus",
+    "termine": "Terminé",
+    "voir": "En savoir plus",
+    "fiche": "La praticienne",
+    "organiser": "Organiser un événement ?",
+    "organiserTexte": "Le réseau vous aide à organiser votre stage, votre atelier ou votre rencontre.",
+    "appeler": "Appeler le 06 75 52 55 25",
+    "jours": "Lu,Ma,Me,Je,Ve,Sa,Di",
+    "aujourdhui": "aujourd'hui",
+    "legende": "Le 20, jour des Happy 20's ; les jours passés sont grisés."
+  },
+  "contactPage": {
+    "surtitre": "Contact",
+    "titre": "Nous écrire",
+    "texte": "Une question, une praticienne à trouver, une envie de rejoindre le réseau ou d'organiser un événement : écrivez-nous.",
+    "action": "Écrire mon message",
+    "statutOuvert": "Joignable maintenant",
+    "statutFerme": "Joignable {quand}",
+    "horairesTitre": "Horaires",
+    "lun": "Lundi au vendredi",
+    "lunH": "10 h – 17 h",
+    "sam": "Samedi",
+    "samH": "10 h – 12 h",
+    "dim": "Dimanche",
+    "dimH": "fermé",
+    "coordonnees": "Coordonnées",
+    "carteTitre": "Le réseau sur la carte",
+    "carteTexte": "Des praticiennes à Annecy, Chambéry et Fayence, et jusqu'en Martinique.",
+    "formTitre": "Votre message",
+    "prenom": "Prénom",
+    "nom": "Nom",
+    "email": "E-mail",
+    "objet": "Objet",
+    "objetQuestion": "Une question",
+    "objetTrouver": "Trouver une praticienne",
+    "objetRejoindre": "Rejoindre le réseau",
+    "objetEvenement": "Organiser un événement",
+    "objetRencontre": "Venir à une Happy 20's",
+    "message": "Votre message",
+    "donnees": "Vos coordonnées servent seulement à vous répondre. <a href=\"#confidentialite\">Politique de confidentialité : à compléter</a>.",
+    "envoyer": "Envoyer"
+  },
+  "introuvable": {
+    "titre": "Ce chemin ne mène nulle part",
+    "texte": "La page que vous cherchez n'existe pas ou plus. Le chemin reprend ici.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Un vieux portail de bois ouvert sur un chemin dans la lumière du matin"
+  }
+}

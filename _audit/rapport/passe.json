@@ -1,0 +1,16 @@
+{
+ "id": "20261203-155722-complet-cible-partiel",
+ "date": "2026-12-03T16:02:07.690Z",
+ "niveau": "complet",
+ "pages": "/,/agenda,/contact,/domaines,/praticiennes",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 17,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

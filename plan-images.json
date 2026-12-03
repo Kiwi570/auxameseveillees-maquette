@@ -1,0 +1,217 @@
+[
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "logo-sombre",
+  "role": "logo",
+  "alt": "Aux Âmes Éveillées, 1er réseau 5D"
+ },
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logo-clair",
+  "role": "logo",
+  "alt": "Aux Âmes Éveillées, 1er réseau 5D"
+ },
+ {
+  "source": "recu/propos-moi.jpg",
+  "nom": "celine-andreo",
+  "role": "portrait",
+  "ratio": "4:5",
+  "cadrage": [
+   47,
+   34
+  ],
+  "alt": "Céline Andreo, fondatrice d'Aux Âmes Éveillées",
+  "beaute": 3
+ },
+ {
+  "source": "recu/isabelle-marini.jpg",
+  "nom": "isabelle-marini",
+  "role": "portrait",
+  "ratio": "4:5",
+  "alt": "Isabelle Marini, praticienne en thérapies émotionnelles",
+  "beaute": 4
+ },
+ {
+  "source": "recu/audrey-cinti.jpg",
+  "nom": "audrey-cinti",
+  "role": "portrait",
+  "ratio": "4:5",
+  "alt": "Audrey Cinti, constellatrice familiale",
+  "beaute": 3
+ },
+ {
+  "source": "recu/sarah-depigny-2.jpg",
+  "nom": "sarah-depigny",
+  "role": "portrait",
+  "ratio": "4:5",
+  "alt": "Sarah Depigny, coach de vie",
+  "beaute": 4
+ },
+ {
+  "source": "recu/marie-laure-guille.jpg",
+  "nom": "marie-laure-guille",
+  "role": "portrait",
+  "ratio": "4:5",
+  "alt": "Marie-Laure Guille, coach intuitive et sophrologue",
+  "beaute": 4
+ },
+ {
+  "source": "recu/angelique-roland-3.jpg",
+  "nom": "angelique-roland",
+  "role": "portrait",
+  "ratio": "4:5",
+  "alt": "Angélique Roland, réflexologue et thérapeute",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/accueil-ouverture.jpg",
+  "source_mobile": "recu/grok/accueil-ouverture-mobile.jpg",
+  "nom": "grok/accueil-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Accueil",
+  "emplacement": "ouverture (plein écran)",
+  "priorite": "Indispensable",
+  "gabarit": "section-fond",
+  "consigne_scene": "Wide view of a large calm mountain lake at blue hour, a few minutes before sunrise, layered mountain ridges on the far shore in soft blue silhouettes, a thin pale apricot glow along the lowest pass of the ridge (the sun itself not visible), mirror-still water reflecting the glow, a light veil of mist lying on the water, an old wooden pontoon entering the frame from the lower right, deep blue sky with the last faint stars in the upper left, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape",
+  "alt": "Lac de montagne à l'heure bleue, juste avant l'aube",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/accueil-ame.jpg",
+  "nom": "grok/accueil-ame",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Accueil",
+  "emplacement": "Qu'est-ce qu'une âme éveillée ?",
+  "priorite": "Indispensable",
+  "gabarit": "portrait-generique",
+  "consigne_scene": "Seen from behind, a woman sitting cross-legged at the end of a wooden pontoon facing a misty mountain lake at sunrise, wrapped in a cream wool shawl, long hair softly blurred, face not visible at all, warm light on the mist, peaceful, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape",
+  "alt": "Une femme de dos, enveloppée d'un châle, face au lac au lever du jour",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/domaine-corps.jpg",
+  "nom": "grok/domaine-corps",
+  "role": "produit",
+  "ratio": "3:2",
+  "page": "Les cinq domaines",
+  "emplacement": "Votre corps",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A quiet treatment room in morning light: a wooden massage table covered with raw linen, a folded wool blanket at its foot, a ceramic bowl of warm water with a small towel beside it on a low oak stool, sheer linen curtain glowing with sunrise light, peaceful and empty, nobody in the room",
+  "alt": "Salle de soin au matin, table en lin et bol d'eau tiède",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/domaine-lieu.jpg",
+  "nom": "grok/domaine-lieu",
+  "role": "produit",
+  "ratio": "3:2",
+  "page": "Les cinq domaines",
+  "emplacement": "Votre lieu de vie",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A bright living room in an old mountain house at morning: wide oak floorboards, a large open window framing distant blue mountains, sunlight drawing a warm rectangle on the floor, a linen armchair, a few green plants in clay pots, a simple wooden bench, tidy and airy, nobody in the room",
+  "alt": "Séjour clair d'une maison de montagne, fenêtre ouverte sur les sommets",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/domaine-alimentation.jpg",
+  "nom": "grok/domaine-alimentation",
+  "role": "produit",
+  "ratio": "3:2",
+  "page": "Les cinq domaines",
+  "emplacement": "Votre alimentation",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A rustic pale oak table near a window at morning: small bunches of fresh herbs (mint, sage, thyme) tied with string, a glass carafe of water catching the light, a ceramic bowl of fresh seasonal vegetables, a few lemons, a linen napkin, natural and generous, nobody",
+  "alt": "Table en chêne au matin : herbes fraîches, carafe d'eau et légumes de saison",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/domaine-mission.jpg",
+  "nom": "grok/domaine-mission",
+  "role": "produit",
+  "ratio": "3:2",
+  "page": "Les cinq domaines",
+  "emplacement": "Votre mission de vie",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A narrow footpath climbing through a high alpine meadow full of small wildflowers toward a bright mountain pass at sunrise, the path leading straight into the light, soft mist in the valley below, nobody on the path, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape",
+  "alt": "Sentier qui monte dans un alpage vers un col au lever du soleil",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/domaine-spiritualite.jpg",
+  "nom": "grok/domaine-spiritualite",
+  "role": "produit",
+  "ratio": "3:2",
+  "page": "Les cinq domaines",
+  "emplacement": "Votre spiritualité",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A wide flat rock high above a sea of clouds at sunrise in the mountains, a folded cream wool blanket and a small ceramic cup of tea left on the rock, distant peaks emerging from the clouds in pink and apricot light, nobody, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape",
+  "alt": "Rocher au-dessus d'une mer de nuages au lever du soleil, une couverture et une tasse posées",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/domaines-ouverture.jpg",
+  "nom": "grok/domaines-ouverture",
+  "role": "galerie",
+  "ratio": "4:5",
+  "page": "Les cinq domaines",
+  "emplacement": "ouverture (image à droite du titre)",
+  "priorite": "Indispensable",
+  "gabarit": "texture",
+  "consigne_scene": "Close-up of tall wild grass blades covered with dew drops, backlit by the first low sunrise light, each drop glowing, soft creamy bokeh in pale apricot and blue tones, calm and delicate",
+  "alt": "Brins d'herbe couverts de rosée, éclairés par le premier soleil",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/agenda-ouverture.jpg",
+  "source_mobile": "recu/grok/agenda-ouverture-mobile.jpg",
+  "nom": "grok/agenda-ouverture",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Agenda",
+  "emplacement": "ouverture (plein cadre)",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A simple bright room prepared for an evening gathering: a circle of linen floor cushions and low wooden stools around a low oak table with a ceramic teapot, cups and a small bowl of dried fruit, warm lamps lit, deep blue dusk outside the tall windows, welcoming and empty, nobody",
+  "alt": "Salle préparée pour une rencontre du soir : coussins en cercle, théière et lampes allumées",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-appel.jpg",
+  "source_mobile": "recu/grok/accueil-appel-mobile.jpg",
+  "nom": "grok/accueil-appel",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Accueil",
+  "emplacement": "appel final (plein jour)",
+  "priorite": "Indispensable",
+  "gabarit": "section-fond",
+  "consigne_scene": "The same large calm mountain lake in clear full morning light, the sun just risen above the ridge, water sparkling in warm light, pale blue sky, an old wooden pontoon entering from the lower right, fresh, bright and serene, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape",
+  "alt": "Le lac en plein matin, soleil levé au-dessus des montagnes",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "produit",
+  "ratio": "3:2",
+  "page": "404",
+  "emplacement": "en tête de page",
+  "priorite": "Conseillée",
+  "gabarit": "404",
+  "alt": "Un vieux portail de bois ouvert sur un chemin dans la lumière du matin",
+  "beaute": 4
+ }
+]

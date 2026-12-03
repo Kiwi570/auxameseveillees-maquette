@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-03T15:16:11.775Z",
+  "plan": "/home/claude/auxameseveillees-maquette/plan-images.json",
+  "attendus": 14,
+  "recus": 14,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "accueil-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Wide view of a large calm mountain lake at blue hour, a few minutes before sunrise, layered mountain ridges on the far shore in soft blue silhouettes, a thin pale apricot glow along the lowest pass of the ridge (the sun itself not visible), mirror-still water reflecting the glow, a light veil of mist lying on the water, an old wooden pontoon entering the frame from the lower right, deep blue sky with the last faint stars in the upper left, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Wide view of a large calm mountain lake at blue hour, a few minutes before sunrise, layered mountain ridges on the far shore in soft blue silhouettes, a thin pale apricot glow along the lowest pass of the ridge (the sun itself not visible), mirror-still water reflecting the glow, a light veil of mist lying on the water, an old wooden pontoon entering the frame from the lower right, deep blue sky with the last faint stars in the upper left, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "agenda-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A simple bright room prepared for an evening gathering: a circle of linen floor cushions and low wooden stools around a low oak table with a ceramic teapot, cups and a small bowl of dried fruit, warm lamps lit, deep blue dusk outside the tall windows, welcoming and empty, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "agenda-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "A simple bright room prepared for an evening gathering: a circle of linen floor cushions and low wooden stools around a low oak table with a ceramic teapot, cups and a small bowl of dried fruit, warm lamps lit, deep blue dusk outside the tall windows, welcoming and empty, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-appel.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "The same large calm mountain lake in clear full morning light, the sun just risen above the ridge, water sparkling in warm light, pale blue sky, an old wooden pontoon entering from the lower right, fresh, bright and serene, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "accueil-appel-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "The same large calm mountain lake in clear full morning light, the sun just risen above the ridge, water sparkling in warm light, pale blue sky, an old wooden pontoon entering from the lower right, fresh, bright and serene, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/accueil-ouverture",
+      "attendu": "accueil-ouverture.jpg",
+      "fichier": "accueil-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of a large calm mountain lake at blue hour, a few minutes before sunrise, layered mountain ridges on the far shore in soft blue silhouettes, a thin pale apricot glow along the lowest pass of the ridge (the sun itself not visible), mirror-still water reflecting the glow, a light veil of mist lying on the water, an old wooden pontoon entering the frame from the lower right, deep blue sky with the last faint stars in the upper left, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-ouverture",
+      "mobile": true,
+      "attendu": "accueil-ouverture-mobile.jpg",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of a large calm mountain lake at blue hour, a few minutes before sunrise, layered mountain ridges on the far shore in soft blue silhouettes, a thin pale apricot glow along the lowest pass of the ridge (the sun itself not visible), mirror-still water reflecting the glow, a light veil of mist lying on the water, an old wooden pontoon entering the frame from the lower right, deep blue sky with the last faint stars in the upper left, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-ame",
+      "attendu": "accueil-ame.jpg",
+      "fichier": "accueil-ame.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/domaine-corps",
+      "attendu": "domaine-corps.jpg",
+      "fichier": "domaine-corps.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/domaine-lieu",
+      "attendu": "domaine-lieu.jpg",
+      "fichier": "domaine-lieu.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/domaine-alimentation",
+      "attendu": "domaine-alimentation.jpg",
+      "fichier": "domaine-alimentation.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/domaine-mission",
+      "attendu": "domaine-mission.jpg",
+      "fichier": "domaine-mission.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/domaine-spiritualite",
+      "attendu": "domaine-spiritualite.jpg",
+      "fichier": "domaine-spiritualite.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/domaines-ouverture",
+      "attendu": "domaines-ouverture.jpg",
+      "fichier": "domaines-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/agenda-ouverture",
+      "attendu": "agenda-ouverture.jpg",
+      "fichier": "agenda-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A simple bright room prepared for an evening gathering: a circle of linen floor cushions and low wooden stools around a low oak table with a ceramic teapot, cups and a small bowl of dried fruit, warm lamps lit, deep blue dusk outside the tall windows, welcoming and empty, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/agenda-ouverture",
+      "mobile": true,
+      "attendu": "agenda-ouverture-mobile.jpg",
+      "fichier": "agenda-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A simple bright room prepared for an evening gathering: a circle of linen floor cushions and low wooden stools around a low oak table with a ceramic teapot, cups and a small bowl of dried fruit, warm lamps lit, deep blue dusk outside the tall windows, welcoming and empty, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "attendu": "accueil-appel.jpg",
+      "fichier": "accueil-appel.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The same large calm mountain lake in clear full morning light, the sun just risen above the ridge, water sparkling in warm light, pale blue sky, an old wooden pontoon entering from the lower right, fresh, bright and serene, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "mobile": true,
+      "attendu": "accueil-appel-mobile.jpg",
+      "fichier": "accueil-appel-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The same large calm mountain lake in clear full morning light, the sun just risen above the ridge, water sparkling in warm light, pale blue sky, an old wooden pontoon entering from the lower right, fresh, bright and serene, no buildings, no boats, no people, European Alpine scenery only (like the French pre-Alps), no tropical vegetation, no Asian landscape. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, luminous and hopeful mood, palette of deep blue-hour navy, soft lavender grey, pale apricot and warm cream, the first soft light of dawn, low and warm near the horizon, tactile raw linen, pale oak, smooth grey stones and still water, set in a pre-Alpine lakeside region of eastern France on a clear late-spring morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.jpg",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

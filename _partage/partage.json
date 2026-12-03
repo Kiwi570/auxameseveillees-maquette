@@ -1,0 +1,186 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-ouverture-1280.webp",
+      "poids": 42257,
+      "sujet": {
+        "x": 603,
+        "y": 245,
+        "l": 595,
+        "h": 350
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "agenda",
+      "langue": "fr",
+      "fichier": "assets/partage/agenda-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/agenda-ouverture-1280.webp",
+      "poids": 54780,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 560
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "celine-andreo-480.webp",
+      "poids": 55665,
+      "sujet": {
+        "x": 723,
+        "y": 29,
+        "l": 423,
+        "h": 569
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "domaines",
+      "langue": "fr",
+      "fichier": "assets/partage/domaines-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/domaine-spiritualite-1600.webp",
+      "poids": 70800,
+      "sujet": {
+        "x": 600,
+        "y": 86,
+        "l": 600,
+        "h": 515
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "praticiennes",
+      "langue": "fr",
+      "fichier": "assets/partage/praticiennes-fr.jpg",
+      "gabarit": "droite",
+      "image": "marie-laure-guille-480.webp",
+      "poids": 75025,
+      "sujet": {
+        "x": 617,
+        "y": 0,
+        "l": 558,
+        "h": 548
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

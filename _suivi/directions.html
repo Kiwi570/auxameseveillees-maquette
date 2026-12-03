@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aux Âmes Éveillées · directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;600&family=Italiana&family=Manrope:wght@400;600&family=Libre+Caslon+Display&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE calme et précis · IDEA trois planches d'intention côte à côte · PICTURE une scène dessinée du moment par direction
+   COLOUR chaque colonne porte sa propre palette · TYPE la police de titres de chaque direction en grand · LAYOUT trois colonnes, empilées sur téléphone */
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#ebe7e1;color:#1d1d1f;font:15px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+header{padding:28px max(4vw,16px) 8px}
+header h1{font:600 22px/1.2 "Hanken Grotesk",sans-serif;margin:0 0 4px}
+header p{margin:0;color:#55524d;max-width:70ch}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:18px max(4vw,16px) 36px}
+@media(max-width:980px){.grille{grid-template-columns:minmax(0,1fr)}}
+.d{border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.08)}
+.scene{height:210px;position:relative}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.corps{padding:20px 22px 22px;flex:1;display:flex;flex-direction:column;gap:12px}
+.lettre{font-size:13px;letter-spacing:.02em;opacity:.75}
+.titre{margin:0;line-height:1.02}
+.amb{margin:0;font-size:15px}
+.nuancier{display:flex;gap:8px}
+.n{flex:1;border-radius:10px;padding:34px 8px 7px;font:600 11.5px/1.25 ui-monospace,Menlo,monospace}
+.n span{display:block;font-weight:400;font-family:inherit;opacity:.85}
+.bouton{align-self:flex-start;border-radius:999px;padding:11px 18px;font-weight:600;font-size:14px}
+.moment{border-radius:12px;padding:12px 14px;font-size:14.5px}
+.moment b{display:block;font-size:12.5px;margin-bottom:3px}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:13.5px}
+dt{font-weight:600}dd{margin:0}
+.reco{display:inline-block;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;margin-left:6px;vertical-align:middle}
+/* A · L'aube */
+.a{background:#F8F1EA;color:#1D2742}
+.a .titre{font-family:Gloock,serif;font-size:44px;font-weight:400}
+.a .bouton{background:#B24C29;color:#fff}
+.a .moment{background:#1D2742;color:#F8F1EA}
+.a .reco{background:#B24C29;color:#fff}
+/* B · Constellation */
+.b{background:#15132E;color:#ECE7F3}
+.b .titre{font-family:Italiana,serif;font-size:40px;letter-spacing:.08em;text-transform:uppercase;font-weight:400}
+.b .corps{font-family:Manrope,sans-serif}
+.b .bouton{background:#E2B95B;color:#15132E}
+.b .moment{background:#F1EDE6;color:#15132E}
+/* C · Abécédaire */
+.c{background:#E6EADF;color:#20352C}
+.c .titre{font-family:"Libre Caslon Display",serif;font-size:44px;font-weight:400}
+.c .corps{font-family:"Work Sans",sans-serif}
+.c .bouton{background:#A9472A;color:#fff}
+.c .moment{background:#20352C;color:#E6EADF}
+.c .reco{background:#20352C;color:#E6EADF}
+</style>
+</head>
+<body>
+<header>
+  <h1>Aux Âmes Éveillées : trois directions</h1>
+  <p>Palette, typographies et moment de l'accueil de chaque direction. Contrastes des boutons mesurés (4,5:1 au moins).</p>
+</header>
+<main class="grille">
+
+<article class="d a">
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1D2742"/><stop offset=".45" stop-color="#5B5D86"/><stop offset=".72" stop-color="#E9A584"/><stop offset="1" stop-color="#F8E2CF"/>
+        </linearGradient>
+        <radialGradient id="soleil" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF4E2"/><stop offset=".5" stop-color="#FBD3A8" stop-opacity=".9"/><stop offset="1" stop-color="#FBD3A8" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="400" height="210" fill="url(#ciel)"/>
+      <circle cx="250" cy="138" r="46" fill="url(#soleil)"/>
+      <circle cx="250" cy="138" r="13" fill="#FFF6E8"/>
+      <path d="M0 150 L60 108 L95 130 L150 82 L205 128 L240 112 L300 140 L345 100 L400 132 L400 210 L0 210Z" fill="#2B3456"/>
+      <path d="M0 160 L80 136 L140 150 L210 128 L280 152 L360 134 L400 146 L400 210 L0 210Z" fill="#3A3F63"/>
+      <rect y="168" width="400" height="42" fill="#46507A"/>
+      <g fill="#FFF0DD"><rect x="215" y="176" width="70" height="2" opacity=".8"/><rect x="228" y="184" width="44" height="2" opacity=".6"/><rect x="238" y="192" width="24" height="2" opacity=".4"/></g>
+      <g fill="#FFE7C7"><circle cx="40" cy="60" r="3.5"/><circle cx="110" cy="44" r="3.5"/><circle cx="180" cy="34" r="3.5" opacity=".7"/><circle cx="330" cy="40" r="3.5" opacity=".5"/><circle cx="370" cy="66" r="3.5" opacity=".35"/></g>
+    </svg>
+  </div>
+  <div class="corps">
+    <div class="lettre">A · Clair et lumineux <span class="reco">Recommandé</span></div>
+    <h2 class="titre">L'aube sur le lac</h2>
+    <p class="amb">L'heure où la nuit finit sur le lac d'Annecy, là où le réseau est né. Lait d'aube, bleu de l'heure bleue, et l'orange du premier soleil réservé aux boutons. Titres en Gloock, très grands, en minuscules ; texte en Hanken Grotesk.</p>
+    <div class="nuancier">
+      <div class="n" style="background:#F8F1EA;color:#1D2742;box-shadow:inset 0 0 0 1px rgba(29,39,66,.15)">#F8F1EA<span>fond</span></div>
+      <div class="n" style="background:#1D2742;color:#F8F1EA">#1D2742<span>heure bleue</span></div>
+      <div class="n" style="background:#B24C29;color:#fff">#B24C29<span>aurore · 5,3:1</span></div>
+    </div>
+    <span class="bouton">Trouver ma praticienne</span>
+    <div class="moment"><b>Le moment de l'accueil · le temps qui passe</b>Le visiteur fait se lever le jour sur le lac en descendant : à chaque palier, un des cinq domaines (votre corps, votre lieu de vie, votre alimentation, votre mission de vie, votre spiritualité) s'éclaire avec ses vraies pratiques et les praticiennes qui les proposent. Il comprend que le réseau accompagne toute une vie, pas seulement la spiritualité. Il peut ensuite ouvrir le domaine qui l'appelle et trouver la bonne personne.</div>
+    <dl><dt>Téléphone</dt><dd>la même scène plein écran, texte du palier en bas</dd><dt>Remplace</dt><dd>le bloc « catégories »</dd><dt>Plan</dt><dd>une journée : de la nuit au plein jour</dd><dt>Niveau visé</dt><dd>Agence AE (lumière), Tiki Cassis (photos du pays)</dd></dl>
+  </div>
+</article>
+
+<article class="d b">
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid slice">
+      <rect width="400" height="210" fill="#15132E"/>
+      <g fill="#ECE7F3" opacity=".35"><circle cx="20" cy="30" r="1"/><circle cx="70" cy="180" r="1"/><circle cx="140" cy="20" r="1"/><circle cx="190" cy="190" r="1"/><circle cx="300" cy="25" r="1"/><circle cx="380" cy="170" r="1"/><circle cx="350" cy="90" r="1"/><circle cx="45" cy="110" r="1"/></g>
+      <g stroke="#E2B95B" stroke-width="1.2" fill="none" opacity=".7"><path d="M90 140 L150 80 L215 110 L270 60 L330 95"/><path d="M150 80 L190 160"/></g>
+      <g fill="#E2B95B"><circle cx="90" cy="140" r="4"/><circle cx="150" cy="80" r="5.5"/><circle cx="215" cy="110" r="4"/><circle cx="270" cy="60" r="4.5"/><circle cx="330" cy="95" r="4"/><circle cx="190" cy="160" r="4"/></g>
+      <circle cx="60" cy="60" r="3.5" fill="#ECE7F3" opacity=".4"/>
+      <g fill="#ECE7F3" font-family="Manrope,sans-serif" font-size="10"><text x="158" y="76">Annecy</text><text x="278" y="56">Chambéry</text><text x="338" y="99">Fayence</text></g>
+    </svg>
+  </div>
+  <div class="corps">
+    <div class="lettre">B · Sombre et étoilé</div>
+    <h2 class="titre">La constellation</h2>
+    <p class="amb">Une nuit d'altitude, encre indigo et poussière d'or : les « travailleurs de lumière » du réseau. Titres en Italiana, capitales fines espacées ; texte en Manrope. L'annuaire et le contact passent en fond clair.</p>
+    <div class="nuancier">
+      <div class="n" style="background:#15132E;color:#ECE7F3;box-shadow:inset 0 0 0 1px rgba(236,231,243,.2)">#15132E<span>fond</span></div>
+      <div class="n" style="background:#F1EDE6;color:#15132E">#F1EDE6<span>lune</span></div>
+      <div class="n" style="background:#E2B95B;color:#15132E">#E2B95B<span>or · 9,7:1</span></div>
+    </div>
+    <span class="bouton">Trouver ma praticienne</span>
+    <div class="moment"><b>Le moment de l'accueil · le geste</b>Le visiteur voit la poussière d'étoiles se rassembler en constellation : chaque étoile est une praticienne du réseau, avec sa ville (Annecy, Chambéry, Fayence, Fort-de-France). Il touche un domaine, et seules restent allumées et reliées celles qui le pratiquent. Il comprend qui fait quoi et où. Il peut ensuite toucher une étoile et ouvrir sa fiche, avec son numéro.</div>
+    <dl><dt>Téléphone</dt><dd>ciel plein écran, domaines en pastilles en bas</dd><dt>Remplace</dt><dd>le bloc « nos praticiens »</dd><dt>Plan</dt><dd>un objet unique : la carte du ciel</dd><dt>Niveau visé</dt><dd>Les Plus Hautes Eaux (nuit, WebGL)</dd></dl>
+  </div>
+</article>
+
+<article class="d c">
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 400 210" preserveAspectRatio="xMidYMid slice">
+      <rect width="400" height="210" fill="#DCE2D3"/>
+      <text x="22" y="160" font-family="'Libre Caslon Display',serif" font-size="150" fill="#20352C">J</text>
+      <text x="96" y="160" font-family="'Libre Caslon Display',serif" font-size="150" fill="#20352C" opacity=".18">K</text>
+      <text x="190" y="160" font-family="'Libre Caslon Display',serif" font-size="150" fill="#20352C" opacity=".08">L</text>
+      <g font-family="'Work Sans',sans-serif" fill="#20352C"><text x="236" y="70" font-size="17" font-weight="600">Janzu</text><text x="236" y="92" font-size="10.5">Pratiquée en eau chaude, pour</text><text x="236" y="106" font-size="10.5">se détendre et se retrouver.</text><text x="236" y="140" font-size="10.5" fill="#A9472A" font-weight="600">→ Céline Andreo, Annecy</text></g>
+      <rect x="0" y="196" width="400" height="14" fill="#20352C"/>
+      <g fill="#E6EADF" font-family="'Work Sans',sans-serif" font-size="9"><text x="14" y="206">A B C D E F G H I</text><text x="112" y="206" font-weight="600">J</text><text x="124" y="206">K L M N O P Q R S T U V W X Y Z</text></g>
+    </svg>
+  </div>
+  <div class="corps">
+    <div class="lettre">C · Contre-pied : ni crème ni nuit <span class="reco">Contre-pied</span></div>
+    <h2 class="titre">L'abécédaire de l'éveil</h2>
+    <p class="amb">Le lexique « Les mots de la 5D » du site devient la colonne de l'accueil : vert tilleul, encre sapin, terre cuite. Lettres géantes en Libre Caslon Display, romain et italique ; texte en Work Sans.</p>
+    <div class="nuancier">
+      <div class="n" style="background:#E6EADF;color:#20352C;box-shadow:inset 0 0 0 1px rgba(32,53,44,.15)">#E6EADF<span>tilleul</span></div>
+      <div class="n" style="background:#20352C;color:#E6EADF">#20352C<span>sapin</span></div>
+      <div class="n" style="background:#A9472A;color:#fff">#A9472A<span>terre · 5,8:1</span></div>
+    </div>
+    <span class="bouton">Trouver ma praticienne</span>
+    <div class="moment"><b>Le moment de l'accueil · l'outil utile</b>Le visiteur fait défiler l'alphabet de A à Z : à chaque lettre, un mot du lexique (ancrage, constellation familiale, janzu, réflexologie, sophrologie…) se définit en une phrase, et la praticienne du réseau qui le pratique apparaît en marge. Il comprend le vocabulaire de l'éveil sans se sentir perdu. Il peut ensuite ouvrir le lexique complet ou la fiche de la praticienne.</div>
+    <dl><dt>Téléphone</dt><dd>alphabet en bande en haut, mot plein écran</dd><dt>Remplace</dt><dd>le bloc « lexique et praticiens »</dd><dt>Plan</dt><dd>un index (jamais fait jusqu'ici)</dd><dt>Niveau visé</dt><dd>Cirenza, Laure Polin (éditorial)</dd></dl>
+  </div>
+</article>
+
+</main>
+</body>
+</html>

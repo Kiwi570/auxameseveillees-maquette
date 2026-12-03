@@ -1,0 +1,1276 @@
+{
+  "logo-sombre": {
+    "nom": "logo-sombre",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Aux Âmes Éveillées, 1er réseau 5D",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "df089679bb15415a",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-sombre-240.webp",
+      "logo-sombre-480.webp"
+    ],
+    "poids": {
+      "logo-sombre-240.webp": 8372,
+      "logo-sombre-480.webp": 17458
+    },
+    "media": "c.media({ nom: 'logo-sombre', alt: \"Aux Âmes Éveillées, 1er réseau 5D\", sizes: '240px' })"
+  },
+  "logo-clair": {
+    "nom": "logo-clair",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "Aux Âmes Éveillées, 1er réseau 5D",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "ec00cfced39d408f",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-clair-240.webp",
+      "logo-clair-480.webp"
+    ],
+    "poids": {
+      "logo-clair-240.webp": 7526,
+      "logo-clair-480.webp": 15508
+    },
+    "media": "c.media({ nom: 'logo-clair', alt: \"Aux Âmes Éveillées, 1er réseau 5D\", sizes: '240px' })"
+  },
+  "celine-andreo": {
+    "nom": "celine-andreo",
+    "source": "recu/propos-moi.jpg",
+    "role": "portrait",
+    "alt": "Céline Andreo, fondatrice d'Aux Âmes Éveillées",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ff7c32d1bd62fcc4",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 34%",
+    "sujet": {
+      "x": 20.5,
+      "y": 11.9,
+      "l": 70.5,
+      "h": 75.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 407,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "celine-andreo-480.webp"
+    ],
+    "poids": {
+      "celine-andreo-480.webp": 28154
+    },
+    "media": "c.media({ nom: 'celine-andreo', alt: \"Céline Andreo, fondatrice d'Aux Âmes Éveillées\", cadrage: '50% 34%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "isabelle-marini": {
+    "nom": "isabelle-marini",
+    "source": "recu/isabelle-marini.jpg",
+    "role": "portrait",
+    "alt": "Isabelle Marini, praticienne en thérapies émotionnelles",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "74397b224e097012",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "41% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0.5,
+      "l": 82.9,
+      "h": 70.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 88,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "isabelle-marini-480.webp"
+    ],
+    "poids": {
+      "isabelle-marini-480.webp": 20748
+    },
+    "media": "c.media({ nom: 'isabelle-marini', alt: \"Isabelle Marini, praticienne en thérapies émotionnelles\", cadrage: '41% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "audrey-cinti": {
+    "nom": "audrey-cinti",
+    "source": "recu/audrey-cinti.jpg",
+    "role": "portrait",
+    "alt": "Audrey Cinti, constellatrice familiale",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e17a018203a09ec3",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 29%",
+    "sujet": {
+      "x": 20.1,
+      "y": 1.2,
+      "l": 60.3,
+      "h": 51.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 42,
+      "top": 0,
+      "width": 413,
+      "height": 516,
+      "source": [
+        488,
+        516
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "488 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,16 fois (source de 413 px après recadrage)"
+    ],
+    "fichiers": [
+      "audrey-cinti-480.webp"
+    ],
+    "poids": {
+      "audrey-cinti-480.webp": 42742
+    },
+    "media": "c.media({ nom: 'audrey-cinti', alt: \"Audrey Cinti, constellatrice familiale\", cadrage: '50% 29%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "sarah-depigny": {
+    "nom": "sarah-depigny",
+    "source": "recu/sarah-depigny-2.jpg",
+    "role": "portrait",
+    "alt": "Sarah Depigny, coach de vie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2b9f428f6c5bcd39",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 14.2,
+      "y": 19.9,
+      "l": 70.9,
+      "h": 60.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 51,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        1668,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sarah-depigny-480.webp"
+    ],
+    "poids": {
+      "sarah-depigny-480.webp": 32612
+    },
+    "media": "c.media({ nom: 'sarah-depigny', alt: \"Sarah Depigny, coach de vie\", cadrage: '50% 52%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "marie-laure-guille": {
+    "nom": "marie-laure-guille",
+    "source": "recu/marie-laure-guille.jpg",
+    "role": "portrait",
+    "alt": "Marie-Laure Guille, coach intuitive et sophrologue",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b6ad42e25061f3cb",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 2.9,
+      "y": 0,
+      "l": 93,
+      "h": 79.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 205,
+      "top": 0,
+      "width": 1498,
+      "height": 1873,
+      "source": [
+        1908,
+        1873
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "marie-laure-guille-480.webp"
+    ],
+    "poids": {
+      "marie-laure-guille-480.webp": 40718
+    },
+    "media": "c.media({ nom: 'marie-laure-guille', alt: \"Marie-Laure Guille, coach intuitive et sophrologue\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "angelique-roland": {
+    "nom": "angelique-roland",
+    "source": "recu/angelique-roland-3.jpg",
+    "role": "portrait",
+    "alt": "Angélique Roland, réflexologue et thérapeute",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "62f91ceafe4c0e19",
+    "ratio": "4:5",
+    "largeurs": [
+      480
+    ],
+    "mobile": null,
+    "cadrage": "39% 43%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 89.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 386,
+      "height": 483,
+      "source": [
+        400,
+        483
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "400 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,24 fois (source de 386 px après recadrage)"
+    ],
+    "fichiers": [
+      "angelique-roland-480.webp"
+    ],
+    "poids": {
+      "angelique-roland-480.webp": 17290
+    },
+    "media": "c.media({ nom: 'angelique-roland', alt: \"Angélique Roland, réflexologue et thérapeute\", cadrage: '39% 43%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Lac de montagne à l'heure bleue, juste avant l'aube",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "c81f44a90e44ee7a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "57% 56%"
+    },
+    "cadrage": "58% 54%",
+    "sujet": {
+      "x": 28.1,
+      "y": 38.9,
+      "l": 53.1,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.85,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2200,
+      "height": 1238,
+      "source": [
+        2200,
+        1238
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 9888,
+      "grok/accueil-ouverture-1280.webp": 26090,
+      "grok/accueil-ouverture-1920.webp": 45624,
+      "grok/accueil-ouverture-mobile-640.webp": 29204,
+      "grok/accueil-ouverture-mobile-1080.webp": 66302
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Lac de montagne à l'heure bleue, juste avant l'aube\", cadrage: '58% 54%', cadrageMobile: '57% 56%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accueil-ame": {
+    "nom": "grok/accueil-ame",
+    "source": "recu/grok/accueil-ame.jpg",
+    "role": "galerie",
+    "alt": "Une femme de dos, enveloppée d'un châle, face au lac au lever du jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "d15f0728a22016b5",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 2.7,
+      "l": 95.5,
+      "h": 97.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 280,
+      "width": 1400,
+      "height": 1750,
+      "source": [
+        1400,
+        2100
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,14 fois (source de 1400 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ame-1024.webp",
+      "grok/accueil-ame-1168.webp",
+      "grok/accueil-ame-1600.webp"
+    ],
+    "poids": {
+      "grok/accueil-ame-1024.webp": 103790,
+      "grok/accueil-ame-1168.webp": 121608,
+      "grok/accueil-ame-1600.webp": 175788
+    },
+    "media": "c.media({ nom: 'grok/accueil-ame', alt: \"Une femme de dos, enveloppée d'un châle, face au lac au lever du jour\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/domaine-corps": {
+    "nom": "grok/domaine-corps",
+    "source": "recu/grok/domaine-corps.jpg",
+    "role": "produit",
+    "alt": "Salle de soin au matin, table en lin et bol d'eau tiède",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8457aa885dcd1930",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "58% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-corps-800.webp",
+      "grok/domaine-corps-1600.webp"
+    ],
+    "poids": {
+      "grok/domaine-corps-800.webp": 30370,
+      "grok/domaine-corps-1600.webp": 98246
+    },
+    "media": "c.media({ nom: 'grok/domaine-corps', alt: \"Salle de soin au matin, table en lin et bol d'eau tiède\", cadrage: '58% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "grok/domaine-lieu": {
+    "nom": "grok/domaine-lieu",
+    "source": "recu/grok/domaine-lieu.jpg",
+    "role": "produit",
+    "alt": "Séjour clair d'une maison de montagne, fenêtre ouverte sur les sommets",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "47783ba3ae4f442c",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 13.6,
+      "l": 100,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-lieu-800.webp",
+      "grok/domaine-lieu-1600.webp"
+    ],
+    "poids": {
+      "grok/domaine-lieu-800.webp": 41824,
+      "grok/domaine-lieu-1600.webp": 136034
+    },
+    "media": "c.media({ nom: 'grok/domaine-lieu', alt: \"Séjour clair d'une maison de montagne, fenêtre ouverte sur les sommets\", cadrage: '52% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "grok/domaine-alimentation": {
+    "nom": "grok/domaine-alimentation",
+    "source": "recu/grok/domaine-alimentation.jpg",
+    "role": "produit",
+    "alt": "Table en chêne au matin : herbes fraîches, carafe d'eau et légumes de saison",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e855d5da68583699",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-alimentation-800.webp",
+      "grok/domaine-alimentation-1600.webp"
+    ],
+    "poids": {
+      "grok/domaine-alimentation-800.webp": 50446,
+      "grok/domaine-alimentation-1600.webp": 138994
+    },
+    "media": "c.media({ nom: 'grok/domaine-alimentation', alt: \"Table en chêne au matin : herbes fraîches, carafe d'eau et légumes de saison\", cadrage: '49% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "grok/domaine-mission": {
+    "nom": "grok/domaine-mission",
+    "source": "recu/grok/domaine-mission.jpg",
+    "role": "produit",
+    "alt": "Sentier qui monte dans un alpage vers un col au lever du soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2080f5dd2148b562",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 46%",
+    "sujet": {
+      "x": 3.1,
+      "y": 4.5,
+      "l": 93.8,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-mission-800.webp",
+      "grok/domaine-mission-1600.webp"
+    ],
+    "poids": {
+      "grok/domaine-mission-800.webp": 82822,
+      "grok/domaine-mission-1600.webp": 249646
+    },
+    "media": "c.media({ nom: 'grok/domaine-mission', alt: \"Sentier qui monte dans un alpage vers un col au lever du soleil\", cadrage: '56% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "grok/domaine-spiritualite": {
+    "nom": "grok/domaine-spiritualite",
+    "source": "recu/grok/domaine-spiritualite.jpg",
+    "role": "produit",
+    "alt": "Rocher au-dessus d'une mer de nuages au lever du soleil, une couverture et une tasse posées",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "1efd9170e90d783c",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "47% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 13.6,
+      "l": 100,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/domaine-spiritualite-800.webp",
+      "grok/domaine-spiritualite-1600.webp"
+    ],
+    "poids": {
+      "grok/domaine-spiritualite-800.webp": 46152,
+      "grok/domaine-spiritualite-1600.webp": 127936
+    },
+    "media": "c.media({ nom: 'grok/domaine-spiritualite', alt: \"Rocher au-dessus d'une mer de nuages au lever du soleil, une couverture et une tasse posées\", cadrage: '47% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "grok/domaines-ouverture": {
+    "nom": "grok/domaines-ouverture",
+    "source": "recu/grok/domaines-ouverture.jpg",
+    "role": "galerie",
+    "alt": "Brins d'herbe couverts de rosée, éclairés par le premier soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e5ad28d36c6f8351",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 6.3,
+      "l": 95.5,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 350,
+      "width": 1400,
+      "height": 1750,
+      "source": [
+        1400,
+        2100
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,14 fois (source de 1400 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/domaines-ouverture-1024.webp",
+      "grok/domaines-ouverture-1168.webp",
+      "grok/domaines-ouverture-1600.webp"
+    ],
+    "poids": {
+      "grok/domaines-ouverture-1024.webp": 65080,
+      "grok/domaines-ouverture-1168.webp": 77236,
+      "grok/domaines-ouverture-1600.webp": 109416
+    },
+    "media": "c.media({ nom: 'grok/domaines-ouverture', alt: \"Brins d'herbe couverts de rosée, éclairés par le premier soleil\", cadrage: '57% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/agenda-ouverture": {
+    "nom": "grok/agenda-ouverture",
+    "source": "recu/grok/agenda-ouverture.jpg",
+    "role": "section-fond",
+    "alt": "Salle préparée pour une rencontre du soir : coussins en cercle, théière et lampes allumées",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c69a95eb5e083f0d",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "63% 44%"
+    },
+    "cadrage": "65% 51%",
+    "sujet": {
+      "x": 25,
+      "y": 0,
+      "l": 75,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/agenda-ouverture-640.webp",
+      "grok/agenda-ouverture-1280.webp",
+      "grok/agenda-ouverture-1920.webp",
+      "grok/agenda-ouverture-2560.webp",
+      "grok/agenda-ouverture-mobile-640.webp",
+      "grok/agenda-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/agenda-ouverture-640.webp": 14530,
+      "grok/agenda-ouverture-1280.webp": 50074,
+      "grok/agenda-ouverture-1920.webp": 92698,
+      "grok/agenda-ouverture-2560.webp": 136810,
+      "grok/agenda-ouverture-mobile-640.webp": 40118,
+      "grok/agenda-ouverture-mobile-1080.webp": 88810
+    },
+    "media": "c.media({ nom: 'grok/agenda-ouverture', alt: \"Salle préparée pour une rencontre du soir : coussins en cercle, théière et lampes allumées\", cadrage: '65% 51%', cadrageMobile: '63% 44%', sizes: '100vw' })"
+  },
+  "grok/accueil-appel": {
+    "nom": "grok/accueil-appel",
+    "source": "recu/grok/accueil-appel.jpg",
+    "role": "section-fond",
+    "alt": "Le lac en plein matin, soleil levé au-dessus des montagnes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "131ddcad6d74ae6a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "56% 67%"
+    },
+    "cadrage": "58% 63%",
+    "sujet": {
+      "x": 0,
+      "y": 16.7,
+      "l": 100,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-appel-640.webp",
+      "grok/accueil-appel-1280.webp",
+      "grok/accueil-appel-1920.webp",
+      "grok/accueil-appel-2560.webp",
+      "grok/accueil-appel-mobile-640.webp",
+      "grok/accueil-appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-appel-640.webp": 17110,
+      "grok/accueil-appel-1280.webp": 57890,
+      "grok/accueil-appel-1920.webp": 97854,
+      "grok/accueil-appel-2560.webp": 139328,
+      "grok/accueil-appel-mobile-640.webp": 42786,
+      "grok/accueil-appel-mobile-1080.webp": 85856
+    },
+    "media": "c.media({ nom: 'grok/accueil-appel', alt: \"Le lac en plein matin, soleil levé au-dessus des montagnes\", cadrage: '58% 63%', cadrageMobile: '56% 67%', sizes: '100vw' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "produit",
+    "alt": "Un vieux portail de bois ouvert sur un chemin dans la lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "cdcfc1e275c3615f",
+    "ratio": "3:2",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/page-404-800.webp",
+      "grok/page-404-1600.webp"
+    ],
+    "poids": {
+      "grok/page-404-800.webp": 45848,
+      "grok/page-404-1600.webp": 140018
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Un vieux portail de bois ouvert sur un chemin dans la lumière du matin\", cadrage: '50% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  }
+}

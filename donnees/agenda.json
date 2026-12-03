@@ -1,0 +1,14 @@
+{
+  "rencontre": { "nom": "Happy 20's", "jour": 20, "heure": "20 h", "texte": "Un temps pour se voir, partager et échanger, et grignoter de bonnes petites choses.", "contact": "Renseignements au 06 75 52 55 25" },
+  "reguliers": [
+    { "titre": "Séances avec Céline Andreo", "quand": "Jeudi matin et samedi après-midi", "ou": "Centre POéZI, 3 avenue de la Mandallaz, Annecy", "texte": "Sur rendez-vous, pour vous accompagner sur votre chemin d'éveil.", "praticienne": "celine-andreo" },
+    { "titre": "Pack « Mon bilan en 21 jours »", "quand": "À votre rythme, en 21 jours", "ou": "À distance", "texte": "Un livret, 6 audios et 21 pratiques, proposés par Sarah Depigny.", "prix": "12 €", "praticienne": "sarah-depigny", "lien": "https://sacoame.systeme.io/pack21jours" },
+    { "titre": "Parler de soi", "quand": "Dates sur demande", "ou": "Atelier de groupe", "texte": "Écrire son « à propos de moi », sa mini-bio, son pitch : dire ce que l'on est plutôt que ce que l'on fait." }
+  ],
+  "passes": [
+    { "titre": "Joÿa, l'Art de la Joie", "date": "2025-02-21", "dateTexte": "21 au 23 février 2025", "ou": "Les Jardins Intérieurs, Nîmes", "texte": "Cycle d'initiation et de formation proposé par Bruno Giuliani." },
+    { "titre": "Mon saboteur et moi", "date": "2023-03-20", "dateTexte": "20 mars 2023", "ou": "Le Châtelard", "texte": "Les habitudes, situations ou parts de soi qui nous protègent ou nous freinent." },
+    { "titre": "Je communique, tu communiques… et on ne se comprend pas", "date": "2023-03-18", "dateTexte": "18 et 19 mars 2023", "ou": "Le Châtelard", "texte": "Écouter, interpréter, anticiper, s'exprimer : les émotions de l'échange." },
+    { "titre": "Mon projet de vie", "date": "2023-02-13", "dateTexte": "13 février 2023, 20 h", "ou": "", "texte": "Pourquoi nos projets ne prennent pas toujours la forme espérée." }
+  ]
+}
