@@ -38,7 +38,7 @@ export default (c) => {
   ${c.media({ nom: 'grok/accueil-ame', alt: c.s('accueil.ame.alt'), cadrage: '50% 45%', classe: 'ame-media', sizes: '(max-width: 760px) 100vw, 42vw', ratio: '4 / 5', attrs: 'data-anime="rideau"' })}
   <div class="ame-texte">
     <h2 data-anime="lignes">${c.t('accueil.ame.titre')}</h2>
-    <p class="ame-grand" data-anime>${c.t('accueil.ame.texte1')}</p>
+    <p class="ame-grand" data-anime data-eveil>${c.t('accueil.ame.texte1')}</p>
     <p data-anime>${c.t('accueil.ame.texte2')}</p>
     <div class="ame-incarner" data-anime>
       <p class="ame-incarner-titre">${c.t('accueil.ame.incarner')}</p>
@@ -93,7 +93,7 @@ export default (c) => {
   <ul class="conteneur equipe-grille" data-anime="cascade">
     ${c.donnees.praticiennes.map((p) => html`<li class="equipe-carte">
       <a href="${c.url('praticiennes', '', `praticienne=${p.slug}`)}" data-libelle="${c.libelle('praticiennes')}" aria-label="${c.s('annuaire.ouvrir', { nom: p.nom })}" data-survol="incline" data-survol-force="4">
-        ${c.media({ nom: p.slug, alt: '', cadrage: '50% 30%', classe: 'equipe-photo', sizes: '(max-width: 760px) 46vw, 22vw', ratio: '4 / 5' })}
+        ${c.media({ nom: p.slug, alt: '', cadrage: '50% 30%', classe: 'equipe-photo', sizes: '(max-width: 760px) 46vw, 22vw', ratio: '4 / 5', attrs: 'data-effet="rayons"' })}
         <span class="equipe-nom">${p.nom}</span>
         <span class="equipe-metier">${p.metier}</span>
         <span class="equipe-ville">${p.ville}</span>
@@ -107,7 +107,11 @@ export default (c) => {
   <div class="conteneur rdv-grille">
     <div class="rdv-date" data-anime>
       <p class="rdv-nom">Happy 20's</p>
-      <p class="rdv-jour" aria-hidden="true">20</p>
+      <div class="rdv-cadran">
+        <svg class="rdv-anneau" viewBox="0 0 200 200" aria-hidden="true" data-superpose><circle class="rdv-anneau-fond" cx="100" cy="100" r="92" pathLength="100"/><circle class="rdv-anneau-trait" data-effet="compte" cx="100" cy="100" r="92" pathLength="100"/></svg>
+        <p class="rdv-jour" aria-hidden="true">20</p>
+      </div>
+      <p class="rdv-dans" data-rdv-dans>${c.t('accueil.rendezvous.prochaine')}</p>
       <p class="rdv-quand"><span data-prochain-20-court>${c.t('accueil.rendezvous.prochaine')}</span> ${c.t('accueil.rendezvous.heure')}</p>
     </div>
     <div class="rdv-texte">
@@ -129,7 +133,7 @@ export default (c) => {
       <p data-anime>${c.t('accueil.mots.texte')}</p>
     </div>
     <dl class="mots-liste" data-anime="cascade">
-      ${c.donnees.lexique.map((m) => html`<div class="mot"><dt>${m.mot}</dt><dd>${m.definition}</dd></div>`)}
+      ${c.donnees.lexique.map((m) => html`<div class="mot"><dt data-effet="mots">${m.mot}</dt><dd>${m.definition}</dd></div>`)}
     </dl>
   </div>
 </section>
@@ -138,6 +142,7 @@ export default (c) => {
   <div class="conteneur reseau-grille">
     ${c.media({ nom: 'celine-andreo', alt: c.s('annuaire.fondatrice') + ' : Céline Andreo', cadrage: '50% 30%', classe: 'reseau-photo', sizes: '(max-width: 760px) 60vw, 28vw', ratio: '4 / 5', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
     <div class="reseau-texte">
+      ${symbole('reseau-symbole')}
       <h2 data-anime="lignes">${c.t('accueil.reseau.titre')}</h2>
       <p data-anime>${c.t('accueil.reseau.texte')}</p>
       <p class="reseau-actions" data-anime>

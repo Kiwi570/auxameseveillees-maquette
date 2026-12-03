@@ -114,7 +114,50 @@
         ]
       },
       "effetsRetires": [],
-      "notes": "Images Grok reçues pendant la construction ; aperçu validé sans retouche."
+      "notes": "Images Grok reçues pendant la construction ; aperçu validé sans retouche. Validée par l utilisateur le 3 décembre 2026 ; note wouhaou à venir (maquette pas encore vue)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.2",
+      "perimetre": [
+        "accueil",
+        "domaines",
+        "agenda",
+        "contact"
+      ],
+      "etapes": [
+        {
+          "etape": "petites animations de section (demande de l'utilisateur)",
+          "budget": 45,
+          "debut": "2026-12-03T17:36:00+01:00",
+          "fin": "2026-12-03T17:40:00+01:00"
+        },
+        {
+          "etape": "audit et corrections",
+          "budget": 30,
+          "debut": "2026-12-03T17:40:00+01:00",
+          "fin": "2026-12-03T18:00:00+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-03T18:00:00+01:00",
+          "fin": "2026-12-03T18:04:00+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "wouhaou": null,
+      "notes": "L'utilisateur trouve la v1 moins riche en petites animations que les maquettes de la skill précédente (exemple : manager-360-maquette, une douzaine d'effets de section). La v11.2 limitait à deux petits effets propres. Sept animations de section ajoutées, chacune liée au contenu.",
+      "audit": {
+        "niveau": "standard",
+        "echecsPremierPassage": 0,
+        "passes": 1,
+        "minutesDePasses": 20,
+        "relances": 0,
+        "corrections": []
+      }
     }
   ]
 }

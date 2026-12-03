@@ -36,7 +36,7 @@ ${D.map((d, i) => {
       <p class="surtitre">${c.t('accueil.aube.prendre')}</p>
       <h2 data-anime="lignes">${d.titre}</h2>
       <p class="dom-lead" data-anime>${d.intro}</p>
-      <blockquote class="dom-citation" data-anime><p>«&nbsp;${d.citation}&nbsp;»</p>${d.auteur ? html`<footer>${d.auteur}</footer>` : ''}</blockquote>
+      <blockquote class="dom-citation" data-anime><p data-eveil>«&nbsp;${d.citation}&nbsp;»</p>${d.auteur ? html`<footer>${d.auteur}</footer>` : ''}</blockquote>
     </div>
     <div class="dom-details">
       <p class="dom-label">${c.t('domainesPage.pratiques')}</p>

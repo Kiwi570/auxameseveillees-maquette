@@ -1,5 +1,20 @@
 {
   "siteActuel": "www.auxameseveillees.fr",
-  "pagesTypes": ["/", "/praticiennes", "/domaines", "/agenda"],
-  "effets": ["aube", "lueur"]
+  "pagesTypes": [
+    "/",
+    "/praticiennes",
+    "/domaines",
+    "/agenda"
+  ],
+  "effets": [
+    "aube",
+    "lueur",
+    "eveil",
+    "rayons",
+    "compte",
+    "mots",
+    "lien",
+    "calendrier",
+    "reseau-lumiere"
+  ]
 }

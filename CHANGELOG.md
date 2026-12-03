@@ -1,5 +1,14 @@
 # Journal des versions
 
+## v2 · 3 décembre 2026
+
+Des petites animations dans les sections, chacune tirée de son contenu :
+
+- **Accueil** : les mots de « Qu'est-ce qu'une âme éveillée ? » s'éveillent un à un au défilement ; les portraits des praticiennes montent et se placent en arc, comme un soleil qui se lève ; un anneau autour du « 20 » se remplit jusqu'au temps déjà écoulé vers la prochaine Happy 20's, avec « Dans N jours » calculé ; un petit soleil se lève sur chacun des trois mots de la 5D et son trait d'aurore se dessine ; le symbole du logo se dessine trait par trait à côté de « Créer du lien ».
+- **Les cinq domaines** : les mots de chaque citation s'éveillent au défilement.
+- **Agenda** : les jours du mois arrivent en vague, puis le 20 rebondit.
+- **Contact** : des lumières partent d'Annecy et suivent les liens du réseau jusqu'à chaque ville quand on fait défiler.
+
 ## v1 · 3 décembre 2026
 
 Première version de la maquette d'Aux Âmes Éveillées, direction « L'aube sur le lac ».

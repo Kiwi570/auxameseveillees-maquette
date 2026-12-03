@@ -513,3 +513,32 @@ html.js:not(.secours) .fiches { display: none; }
 .mention-ia { font-size: 13px; }
 .pied-legal { display: flex; flex-wrap: wrap; gap: 4px 24px; }
 .pied-legal span { display: block; }
+
+/* ———————————————— v2 : petites animations de section ———————————————— */
+/* Mots qui s'éveillent un à un au défilement (opacité posée par le script, mot par mot ; tout reste allumé ensuite). */
+.mot-eveil { transition: none; }
+
+/* Les praticiennes du réseau : les portraits se lèvent en arc, comme un soleil. */
+.equipe-grille { padding-top: 24px; }
+
+/* Se retrouver : un anneau autour du 20 montre le temps qui reste jusqu'au prochain 20. */
+.rdv-cadran { position: relative; isolation: isolate; display: grid; place-items: center; width: min(100%, 30rem); margin-inline: auto; }
+.rdv-anneau { position: absolute; z-index: -1; width: 92%; aspect-ratio: 1; height: auto; transform: rotate(-90deg); overflow: visible; }
+.rdv-anneau circle { fill: none; stroke-width: 2.4; }
+.rdv-anneau-fond { stroke: rgba(248, 241, 234, .16); }
+.rdv-anneau-trait { stroke: var(--peche); stroke-linecap: round; stroke-dasharray: 100 100; stroke-dashoffset: 100; }
+.rdv-dans { margin: 0 0 .3em; font-weight: 600; color: var(--peche); font-size: 1.15rem; }
+
+/* Les mots de la 5D : un petit soleil se lève sur chaque mot et un trait d'aurore le souligne. */
+.mot dt { position: relative; padding-bottom: .25em; --trait: 1; }
+.mot dt::after { content: ''; position: absolute; left: 0; bottom: 0; width: 3.2em; height: 3px; border-radius: 3px; background: var(--peche); transform-origin: 0 50%; transform: scaleX(var(--trait, 1)); }
+.mot dt::before { content: ''; position: absolute; left: 3.5em; bottom: -4px; width: 11px; height: 11px; border-radius: 50%; background: var(--aurore); transform: translateY(calc((1 - var(--trait, 1)) * 16px)); opacity: var(--trait, 1); }
+
+/* Le réseau : le symbole du logo se dessine, « créer du lien ». */
+.reseau-symbole { width: 54px; color: var(--nuit); margin-bottom: 14px; }
+.reseau-symbole :is(line, circle, path) { vector-effect: non-scaling-stroke; }
+
+/* Contact : des lumières circulent sur les liens du réseau quand on fait défiler. */
+.carte-lumiere circle { fill: var(--aurore); }
+.carte-lumiere .carte-lumiere-halo { fill: rgba(178, 76, 41, .22); }
+:is(html.secours, html:not(.js)) .carte-lumieres { display: none; }

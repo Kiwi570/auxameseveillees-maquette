@@ -2,7 +2,7 @@
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages).
    Effets du plan : « aube » (le moment de l'accueil : le jour se lève sur les cinq domaines) et « lueur »
    (la lueur du soleil de l'ouverture, qui suit doucement la souris et grandit quand on quitte la nuit). */
-import { demarrer, versObjet } from './socle/index.js?v=1';
+import { demarrer, versObjet } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -265,6 +265,128 @@ function statut() {
   }
 }
 
+/* ———————————————— v2 : petites animations de section ———————————————— */
+const tactile = () => matchMedia('(max-width: 760px)').matches;
+
+/* Mots qui s'éveillent un à un au défilement ; ce qui est allumé le reste (jamais d'aller-retour). */
+function decouperMots(el) {
+  const mots = [];
+  const parcourir = (n) => {
+    [...n.childNodes].forEach((x) => {
+      if (x.nodeType === 3) {
+        const morceaux = x.textContent.split(/( +|\n+)/);
+        if (morceaux.length < 2 && !x.textContent.trim()) return;
+        const f = document.createDocumentFragment();
+        morceaux.forEach((m) => {
+          if (!m) return;
+          if (/^( +|\n+)$/.test(m)) { f.appendChild(document.createTextNode(m)); return; }
+          const s = document.createElement('span'); s.className = 'mot-eveil'; s.textContent = m; f.appendChild(s); mots.push(s);
+        });
+        x.replaceWith(f);
+      } else if (x.nodeType === 1) parcourir(x);
+    });
+  };
+  parcourir(el);
+  return mots;
+}
+function eveil() {
+  if (!ST) return;
+  $$('[data-eveil]').forEach((el) => {
+    const mots = decouperMots(el);
+    if (!mots.length) return;
+    el.dataset.effet = 'eveil';
+    let max = 0;
+    const n = mots.length;
+    const maj = () => mots.forEach((m, i) => { const t = Math.min(1, Math.max(0, (max * (n + 5) - i) / 5)); m.style.opacity = (0.2 + 0.8 * t).toFixed(3); });
+    const suivre = (s) => { if (s.progress > max) { max = s.progress; maj(); } };
+    ST.create({ trigger: el.closest('section') || el, start: 'top 75%', end: 'center 40%', onUpdate: suivre, onRefresh: suivre });
+    maj();
+  });
+}
+
+/* Les praticiennes : les portraits montent et se placent en arc, comme un soleil qui se lève. */
+function rayons() {
+  const photos = $$('.equipe-photo');
+  if (!photos.length || !ST) return;
+  const c = (photos.length - 1) / 2;
+  photos.forEach((p, i) => {
+    const d = Math.abs(i - c);
+    gsap.fromTo(p, { y: () => (tactile() ? 40 + (i % 2) * 30 : 70 + d * 26) },
+      { y: () => (tactile() ? (i % 2) * 18 : d * d * 6), ease: 'none', immediateRender: true,
+        scrollTrigger: { trigger: '.equipe', start: 'top 90%', end: 'top 20%', scrub: 0.5, invalidateOnRefresh: true } });
+  });
+}
+
+/* Se retrouver : l'anneau du 20 se remplit jusqu'au temps déjà écoulé vers le prochain 20 ; « Dans N jours ». */
+function compte() {
+  const trait = $('.rdv-anneau-trait');
+  const p = prochain20();
+  const n = p.maintenant;
+  const auj = Date.UTC(n.a, n.m, n.j), cible = p.date.getTime() - 12 * 3600e3;
+  const jours = Math.max(0, Math.round((cible - auj) / 86400e3));
+  const precedent = Date.UTC(p.mois === 0 ? p.annee - 1 : p.annee, p.mois === 0 ? 11 : p.mois - 1, 20);
+  const fraction = Math.min(1, Math.max(0.04, (auj - precedent) / (cible - precedent)));
+  $$('[data-rdv-dans]').forEach((el) => { el.textContent = p.aujourdhui ? 'Ce soir, 20 h' : jours === 1 ? 'Demain soir' : `Dans ${jours} jours`; });
+  if (!trait || !ST) return;
+  gsap.fromTo(trait, { strokeDashoffset: 100 }, { strokeDashoffset: 100 - fraction * 100, ease: 'none',
+    scrollTrigger: { trigger: '.rdv', start: 'top 80%', end: 'center 50%', scrub: 0.6 } });
+}
+
+/* Les mots de la 5D : un petit soleil se lève sur chaque mot, son trait d'aurore se dessine. */
+function mots5d() {
+  const dts = $$('.mot dt');
+  if (!dts.length || !ST) return;
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '.mots', start: 'top 75%', end: 'center 45%', scrub: 0.6 } });
+  dts.forEach((dt, i) => tl.fromTo(dt, { '--trait': 0 }, { '--trait': 1, duration: 1, ease: 'power2.out' }, i * 0.45));
+}
+
+/* Le réseau : le symbole du logo se dessine trait par trait, « créer du lien ». */
+function lien() {
+  const svg = $('.reseau-symbole');
+  if (!svg || !ST) return;
+  const traits = $$('.symbole-axe > *', svg);
+  const longueurs = traits.map((t) => { try { return t.getTotalLength(); } catch { return 100; } });
+  traits.forEach((t, i) => { t.style.strokeDasharray = `${longueurs[i]} ${longueurs[i]}`; });
+  svg.dataset.effet = 'lien';
+  const tl = gsap.timeline({ scrollTrigger: { trigger: '.reseau', start: 'top 80%', end: 'center 45%', scrub: 0.6 } });
+  tl.fromTo($('.symbole-rayons', svg), { opacity: 0, scale: 0.5, transformOrigin: '263px 220px' }, { opacity: 1, scale: 1, duration: 0.5 }, 0)
+    .fromTo($('.symbole-point', svg), { scale: 0, transformOrigin: '263px 220px' }, { scale: 1, duration: 0.3 }, 0.1);
+  traits.forEach((t, i) => tl.fromTo(t, { strokeDashoffset: longueurs[i] }, { strokeDashoffset: 0, duration: 0.35, ease: 'none' }, 0.25 + i * 0.12));
+  tl.fromTo($('.symbole-disque', svg), { scale: 0, transformOrigin: '263px 570px' }, { scale: 1, duration: 0.35, ease: 'back.out(2)' }, 0.7);
+}
+
+/* Agenda : les jours du mois arrivent en vague, puis le 20 rebondit. */
+function calendrierVague() {
+  const grille = $('.cal-grille');
+  if (!grille || !ST) return;
+  grille.dataset.effet = 'calendrier';
+  const jours = $$('.cal-jour', grille), vingt = $('.cal-jour--vingt', grille);
+  let joue = false;
+  const jouer = () => {
+    if (joue) return; joue = true;
+    gsap.fromTo(jours, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: 'back.out(2)', stagger: { each: 0.018, from: 'start' }, clearProps: 'transform,opacity' });
+    if (vingt) gsap.fromTo(vingt, { scale: 1 }, { scale: 1.25, duration: 0.25, yoyo: true, repeat: 1, ease: 'power2.out', delay: 0.9, clearProps: 'transform' });
+  };
+  ST.create({ trigger: '.ag-mois-section', start: 'top 70%', onEnter: jouer, onRefresh: (s) => { if (s.progress > 0) jouer(); } });
+}
+
+/* Contact : des lumières circulent d'Annecy vers chaque ville du réseau quand on fait défiler. */
+function lumieres() {
+  const svg = $('.carte');
+  if (!svg || !ST) return;
+  const liens = $$('.carte-liens path', svg), points = $$('.carte-lumiere', svg);
+  if (!liens.length || liens.length !== points.length) return;
+  const L = liens.map((l) => l.getTotalLength());
+  const placer = (p) => points.forEach((pt, i) => {
+    const t = Math.min(1, Math.max(0, p * 1.35 - i * 0.12));
+    const q = liens[i].getPointAtLength(L[i] * t);
+    pt.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})`);
+    pt.style.opacity = t <= 0 ? 0 : 1;
+  });
+  placer(0.35);
+  ST.create({ trigger: '.ct-tete', start: 'top top', end: 'bottom top', scrub: 0.4, onUpdate: (s) => placer(0.35 + s.progress * 0.65), onRefresh: (s) => placer(0.35 + s.progress * 0.65) });
+}
+
 demarrer({
   preparer() {
     afficherProchain20();
@@ -273,6 +395,13 @@ demarrer({
     annuaire();
     calendrier();
     statut();
+    eveil();
+    rayons();
+    compte();
+    mots5d();
+    lien();
+    calendrierVague();
+    lumieres();
     window.dispatchEvent(new CustomEvent('site:preparer'));
   },
   jouer: intro,

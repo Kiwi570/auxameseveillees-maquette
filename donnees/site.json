@@ -2,14 +2,40 @@
   "nom": "Aux Âmes Éveillées",
   "adresse": "https://auxameseveillees-maquette.vercel.app",
   "siteActuel": "www.auxameseveillees.fr",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "praticiennes", "domaines", "agenda", "contact"],
-  "actionEntete": { "page": "contact", "ancre": "ecrire" },
-  "couleurs": { "fond": "#F8F1EA", "texte": "#1D2742", "voile": "#1D2742", "ouverture": "#1D2742", "menu": "#1D2742", "theme": "#F8F1EA" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "praticiennes",
+    "domaines",
+    "agenda",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "contact",
+    "ancre": "ecrire"
+  },
+  "couleurs": {
+    "fond": "#F8F1EA",
+    "texte": "#1D2742",
+    "voile": "#1D2742",
+    "ouverture": "#1D2742",
+    "menu": "#1D2742",
+    "theme": "#F8F1EA"
+  },
   "formeVoile": "iris",
-  "contact": { "telephone": "06 75 52 55 25", "telephoneLien": "+33675525525", "email": "contact@auxameseveillees.fr", "adresse": "Centre POéZI, 3 avenue de la Mandallaz, 74000 Annecy" },
-  "polices": ["/assets/fonts/gloock-400.woff2", "/assets/fonts/hanken-400.woff2"],
+  "contact": {
+    "telephone": "06 75 52 55 25",
+    "telephoneLien": "+33675525525",
+    "email": "contact@auxameseveillees.fr",
+    "adresse": "Centre POéZI, 3 avenue de la Mandallaz, 74000 Annecy"
+  },
+  "polices": [
+    "/assets/fonts/gloock-400.woff2",
+    "/assets/fonts/hanken-400.woff2"
+  ],
   "imagePartage": "grok/accueil-ouverture-1280.webp",
   "curseur": false
 }

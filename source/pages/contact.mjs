@@ -25,6 +25,7 @@ const CARTE = (() => {
   <text class="carte-mer-nom" x="300" y="722">Méditerranée</text>
   <g class="carte-liens" fill="none">${liens}</g>
   ${villes}
+  <g class="carte-lumieres" aria-hidden="true">${VILLES.slice(1).concat([{}]).map((_, i) => `<g class="carte-lumiere" data-effet="reseau-lumiere" data-lien="${i}"><circle r="13" class="carte-lumiere-halo"/><circle r="5"/></g>`).join('')}</g>
   <g class="carte-ile" transform="translate(96 590)"><circle r="56" /><path d="M-18 -20 C -6 -30, 12 -24, 16 -8 C 22 4, 14 20, 4 26 C -8 30, -20 18, -22 4 C -24 -6, -24 -14, -18 -20 Z" /><circle class="carte-point" cx="-6" cy="4" r="6" /><text x="-56" y="84">Fort-de-France</text><text class="carte-note" x="-56" y="106">Martinique</text></g>
 </svg>`;
 })();
